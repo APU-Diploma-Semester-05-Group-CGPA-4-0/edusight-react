@@ -1,0 +1,436 @@
+[data-theme='dark'] {
+
+    .special-case-student-profile-personal-info-1,
+    .special-case-student-profile-personal-info-2 div {
+        background-color: #222529;
+    }
+
+    .special-case-student-profile-path a,
+    .special-case-student-profile-path p {
+        color: #FFFFFF;
+    }
+
+    .special-case-student-profile-path svg path {
+        stroke: #FFFFFF;
+    }
+
+    .special-case-student-profile-issue-description p {
+        color: rgba(255, 255, 255, 0.8);
+    }
+
+    .special-case-student-profile-attendance-table,
+    .special-case-student-profile-grade-table,
+    .special-case-student-profile-attendance-table th,
+    .special-case-student-profile-grade-table th {
+        border-color: rgba(255, 255, 255, 0.8);
+    }
+
+    .special-case-student-profile-attendance-table td,
+    .special-case-student-profile-grade-table td {
+        background-color: #222529;
+        border-color: rgba(255, 255, 255, 0.8);
+    }
+}
+
+.special-case-student-profile-main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100vw;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.special-case-student-profile-upper-content {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #C9C4C4;
+}
+
+.special-case-student-profile-path {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-path svg {
+    width: 10px;
+    height: 20px;
+    aspect-ratio: 1/2;
+    stroke-width: 1px;
+    stroke: #000;
+}
+
+.special-case-student-profile-path a,
+.special-case-student-profile-specific-student {
+    color: #000;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.special-case-student-profile-title {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-name {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+.special-case-student-profile-tag {
+    display: flex;
+    height: 36px;
+    padding: 3px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: #FFAA0D;
+    color: #FFF;
+    font-weight: 700;
+}
+
+.special-case-student-profile-personal-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-personal-info-1 {
+    display: flex;
+    max-width: 550px;
+    padding: 30px 40px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    background: #FFF;
+}
+
+.special-case-student-profile-img {
+    width: 100px;
+    height: 100px;
+    aspect-ratio: 1/1;
+    border-radius: 100px;
+    object-fit: cover;
+}
+
+.special-case-student-profile-info-box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.special-case-student-profile-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.special-case-student-profile-info-title,
+.special-case-student-profile-info-colon,
+.special-case-student-profile-info-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.special-case-student-profile-personal-info-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.special-case-student-profile-info-programme {
+    display: flex;
+    min-height: 210px;
+    padding: 15px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #FFF;
+}
+
+.special-case-student-profile-info-programme-box,
+.special-case-student-profile-info-special-case-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    flex: 1 0 0;
+    align-self: stretch;
+    text-align: justify;
+    font-size: 14px;
+    letter-spacing: 1.2px;
+}
+
+.special-case-student-profile-info-programme-title,
+.special-case-student-profile-info-special-case-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.special-case-student-profile-info2-name,
+.special-case-student-profile-info2-levelstudy,
+.special-case-student-profile-info2-duration,
+.special-case-student-profile-info2-status,
+.special-case-student-profile-info2-caseID,
+.special-case-student-profile-info2-description {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+    font-size: 14px;
+}
+
+.special-case-student-profile-info2-name-box,
+.special-case-student-profile-info2-levelstudy-box,
+.special-case-student-profile-info2-duration-box,
+.special-case-student-profile-info2-status-box,
+.special-case-student-profile-info2-caseID-box,
+.special-case-student-profile-info2-description-box {
+    display: flex;
+    min-width: 170px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.special-case-student-profile-info-special-case {
+    display: flex;
+    padding: 15px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1 0 0;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #FFF;
+}
+
+.special-case-student-profile-issues-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-issues {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    font-size: 14px;
+    line-height: 28px;
+    /* 200% */
+    letter-spacing: 2.1px;
+}
+
+.special-case-student-profile-issues-specialCase {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    flex: 1 0 0;
+}
+
+.special-case-student-profile-issue-specialCase-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-issue-title {
+    display: flex;
+    padding: 10px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.special-case-student-profile-issue-description {
+    display: flex;
+    padding: 0px 10px;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    color: #686868;
+}
+
+.special-case-student-profile-issue-description p:first-of-type {
+    min-width: 115px;
+    font-weight: 700;
+}
+
+.special-case-student-profile-issues-specialCase .special-case-student-profile-issue-title {
+    border: 0.5px solid var(--system-orange-border);
+    background: var(--system-orange-bg);
+    color: var(--system-orange-font-color);
+}
+
+.special-case-student-profile-issues-flag {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 2.1px;
+}
+
+.special-case-student-profile-attendance,
+.special-case-student-profile-grades {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #C9C4C4;
+}
+
+.special-case-student-profile-attendance-title,
+.special-case-student-profile-grade-title,
+.special-case-student-profile-solution-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 3.2px;
+    align-self: stretch;
+}
+
+.special-case-student-profile-attendance-rate,
+.special-case-student-profile-grade-rate {
+    font-weight: 400;
+}
+
+.special-case-student-profile-attendance-table,
+.special-case-student-profile-grade-table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    background-color: #fff;
+}
+
+.special-case-student-profile-attendance-table th,
+.special-case-student-profile-grade-table th,
+.special-case-student-profile-attendance-table td,
+.special-case-student-profile-grade-table td {
+    min-width: 190px;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid #2F2F2F;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.special-case-student-profile-attendance-table tr td:last-child,
+.special-case-student-profile-grade-table td:last-child {
+    width: 125px;
+    min-width: 125px;
+}
+
+.special-case-student-profile-attendance-table th,
+.special-case-student-profile-grade-table th {
+    align-self: stretch;
+    background: #686868;
+    color: #FFF;
+}
+
+.special-case-student-profile-attendance-table .special-case-student-profile-attendance-topic {
+    width: 100%;
+    max-width: 650px;
+    text-align: left;
+}
+
+.special-case-student-profile-attendance-status-good {
+    background: #E2F2F2;
+    color: #05940A;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.special-case-student-profile-attendance-status-bad {
+    background: #FBE2E6;
+    color: #CA0303;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.special-case-student-profile-attendance-table button,
+.special-case-student-profile-grade-table button {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #3981BB;
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.special-case-student-profile-grade-table th {
+    min-width: unset;
+}
+
+.special-case-student-profile-grade-table .special-case-student-profile-grade-topic {
+    width: 100%;
+    max-width: 650px;
+    text-align: left;
+}
+
+.special-case-student-profile-grade-table .special-case-student-profile-grade-final-exam,
+.special-case-student-profile-grade-table .special-case-student-profile-grade-assignments,
+.special-case-student-profile-grade-table .special-case-student-profile-grade {
+    min-width: 140px;
+}
+
+.special-case-student-profile-grade-status-good {
+    background: #E2F2F2;
+    color: #05940A;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.special-case-student-profile-grade-status-bad {
+    background: #FBE2E6;
+    color: #CA0303;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}

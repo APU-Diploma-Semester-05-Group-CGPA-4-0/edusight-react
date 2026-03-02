@@ -1,0 +1,285 @@
+:root {
+    /* Font */
+    --course-class-schedule-time-table-action-font-color: #FFF;
+    --course-class-schedule-time-table-action-cancel-font-color: #686868;
+    --course-class-schedule-time-table-button-font-color: #000;
+    --course-class-schedule-table-header-font-color: #FFF;
+    /* Color */
+    --course-class-schedule-table-header-background-color: #686868;
+    --course-class-schedule-table-border-color: #2F2F2F;
+    --course-class-schedule-table-data-background-color: #FFF;
+    --course-class-schedule-time-table-action-background-color: #3981BB;
+    --course-class-schedule-time-table-action-cancel-background-color: #E2F0FD;
+    --course-class-schedule-time-table-button-background-color: #DBDBDB;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --course-class-schedule-tab-font-color: #FFF;
+    --course-class-schedule-time-table-button-font-color: #FFF;
+    /* Color */
+    --course-class-schedule-tab-border-color: #FFF;
+    --course-class-schedule-table-border-color: #FFFFFF9E;
+    --course-class-schedule-table-data-background-color: #222529;
+    --course-class-schedule-time-table-button-background-color: #3981BB;
+}
+
+/* Time Table Tab */
+/* Time Table Table */
+
+.course-class-schedule-specific-tab-section {
+    display: flex;
+    padding: 0px 15px;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-class-schedule-time-table-table-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-class-schedule-time-table-table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.course-class-schedule-time-table-header, .course-class-schedule-time-table-info {
+    height: 40px;
+    padding: 10px;
+    border: 2px solid var(--course-class-schedule-table-border-color);
+    word-wrap: break-word;
+}
+
+.course-class-schedule-time-table-header {
+    background-color: var(--course-class-schedule-table-header-background-color);
+    color: var(--course-class-schedule-table-header-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-align: center;
+}
+
+#course-class-schedule-time-table-week {
+    width: 8%;
+}
+
+#course-class-schedule-time-table-date {
+    width: 12%;
+}
+
+#course-class-schedule-time-table-topic-lecturer, #course-class-schedule-time-table-topic-academic-coordinator {
+    width: 35%;
+}
+
+#course-class-schedule-time-table-time {
+    width: 20%;
+}
+
+#course-class-schedule-time-table-action-lecturer, #course-class-schedule-time-table-action-academic-coordinator {
+    width: 25%;
+}
+
+.course-class-schedule-time-table-info {
+    background-color: var(--course-class-schedule-table-data-background-color);
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+}
+
+#course-class-schedule-time-table-topic-info {
+    text-align: left;
+}
+
+.action-button-group {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.course-class-schedule-time-table-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.course-class-schedule-time-table-action {
+    display: flex;
+    padding: 5px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 2px;
+    background: var(--course-class-schedule-time-table-action-background-color);
+    color: var(--course-class-schedule-time-table-action-font-color);
+    font-size: 10px;
+    font-weight: 700;
+    border: none;
+    text-decoration: none;
+}
+
+.course-class-schedule-time-table-action:hover {
+    background: var(--button-hover-bg-color);
+}
+
+#course-class-schedule-time-table-action-cancel {
+    background: var(--course-class-schedule-time-table-action-cancel-background-color);
+    color: var(--course-class-schedule-time-table-action-cancel-font-color);
+}
+
+/* Time Table Request Class & Schedule Button */
+form.form.request-class-pop-up {
+    display: flex;
+    width: 600px;
+    padding: 30px 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 37px;
+    transform: scale(0.85);
+}
+
+.course-class-schedule-time-table-button {
+    display: flex;
+    padding: 15px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: var(--course-class-schedule-time-table-button-background-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    color: var(--course-class-schedule-time-table-class-button-font-color);
+}
+
+div.MuiFormControl-root.MuiPickersTextField-root.custom-datepicker,
+div.MuiFormControl-root.MuiPickersTextField-root.custom-time-picker.custom-timepicker {
+    border: 1px solid var(--primary-font-color) !important;
+    border-radius: 5px !important;
+}
+
+div.MuiPickersInputBase-root.MuiPickersOutlinedInput-root.MuiPickersInputBase-colorPrimary.MuiPickersInputBase-adornedEnd,
+div.MuiPickersSectionList-root.MuiPickersInputBase-sectionsContainer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    color: var(--primary-font-color) !important;
+    font-size: 14px !important;
+    border: none !important;
+    outline: none !important;
+    padding: 5px !important;
+}
+
+div.MuiPickersInputBase-root.MuiPickersOutlinedInput-root.MuiPickersInputBase-colorPrimary.MuiPickersInputBase-adornedEnd:hover {
+    border: none;
+    outline: none;
+}
+
+div.MuiPickersSectionList-root.MuiPickersInputBase-sectionsContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    padding: 5px;
+}
+
+/* Date Picker Calendar Days */
+.MuiPickersDay-root {
+    color: black !important;
+    background-color: #ffffff !important;
+    font-family: "Century Gothic", sans-serif !important;
+}
+
+/* Paper Component (Calendar Popup) */
+.MuiPaper-root {
+    border-radius: 12px !important;
+}
+
+/* Outlined Input Field */
+.MuiOutlinedInput-root {
+    background-color: #f5f5f5 !important;
+    color: #000000 !important;
+    border-radius: 20px !important;
+    font-family: "Century Gothic", sans-serif !important;
+}
+
+/* Remove all borders from outlined input */
+.MuiOutlinedInput-notchedOutline {
+    border: none !important;
+}
+
+/* Remove hover border */
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border: none !important;
+}
+
+/* Remove focus border */
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border: none !important;
+}
+
+/* Input text styling */
+.MuiOutlinedInput-input {
+    padding: 12px !important;
+    font-family: "Century Gothic", sans-serif !important;
+}
+
+/* Hide calendar icon */
+.MuiInputAdornment-root .MuiIconButton-root {
+    display: none !important;
+}
+
+/* Alternative selectors for specific date picker components */
+.MuiDatePicker-root .MuiInputAdornment-root .MuiIconButton-root,
+.MuiDesktopDatePicker-root .MuiInputAdornment-root .MuiIconButton-root {
+    display: none !important;
+}
+
+.css-joz0rk-MuiPickersSectionList-section-MuiPickersInputBase-section {
+    font-family: "Century Gothic" !important;
+    font-size: inherit;
+    letter-spacing: inherit;
+    line-height: 1.4375em;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.css-1jpopwz-MuiPickersSectionList-sectionContent-MuiPickersInputBase-sectionContent {
+    outline: none;
+    font-family: "Century Gothic" !important;
+    line-height: 1.4375em;
+    letter-spacing: inherit;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    outline: none;
+}
+
+/* Custom TimePicker styling */
+
+.custom-timepicker .MuiPickersInputBase-root {
+    color: var(--primary-font-color);
+    font-family: "Century Gothic", sans-serif;
+    font-size: 14px;
+    border: none;
+    outline: none;
+}
+
+/* Remove hover effects for TimePicker */
+/* .custom-timepicker:hover {
+    border: 1px solid var(--primary-font-color) !important;
+    box-shadow: none !important;
+} */
+
+.custom-timepicker .MuiPickersInputBase-root:hover {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}

@@ -1,0 +1,130 @@
+:root {
+    /* Font */
+    --course-class-schedule-tab-font-color: #686868;
+    --course-class-schedule-selected-tab-font-color: #5FA1FF;
+    /* Color */
+    --course-class-schedule-tab-border-color: #686868;
+    --course-class-schedule-selected-tab-border-color: #5FA1FF;
+    --course-class-schedule-progress-bar-icon-color: #466BB6;
+    --course-class-schedule-progress-bar-item-done-color: #466BB6;
+    --course-class-schedule-progress-bar-item-default-color: #D5D5D5;
+    --course-class-schedule-progress-bar-list-border-color: #466BB6;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --course-class-schedule-tab-font-color: #FFF;
+    /* Color */
+    --course-class-schedule-tab-border-color: #FFF;
+}
+
+.course-class-schedule.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+/* Course class schedule header section */
+
+.course-class-schedule-header-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-class-schedule-header {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+/* Progress Bar Section */
+
+.course-class-schedule-progress-bar-section {
+    display: flex;
+    padding: 0px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-class-schedule-progress-icon {
+    fill: var(--course-class-schedule-progress-bar-icon-color);
+}
+
+/* Progress Bar */
+
+.course-class-schedule-progress-bar-list {
+    display: flex;
+    height: 35px;
+    padding: 5px;
+    align-items: center;
+    gap: 4px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 2px solid var(--course-class-schedule-progress-bar-list-border-color);
+}
+
+.course-class-schedule-progress-bar-item {
+    flex: 1 0 0;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--course-class-schedule-progress-bar-item-default-color);
+}
+
+#course-class-schedule-progress-bar-item-done {
+    background: var(--course-class-schedule-progress-bar-item-done-color);
+}
+
+.course-class-schedule-progress-percentage {
+    width: 80px;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+/* Tab Section */
+.course-class-schedule-tab-section {
+    display: flex;
+    height: 64px;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    padding-bottom: 100px;
+}
+
+.course-class-schedule-tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 70px;
+    align-self: stretch;
+    gap: 10px;
+    flex: 1 0 0;
+    height: 64px;
+    text-decoration: none;
+    color: var(--course-class-schedule-tab-font-color);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-bottom: 2px solid var(--course-class-schedule-tab-border-color);
+}
+
+.course-class-schedule-tab.active-tab {
+    color: var(--course-class-schedule-selected-tab-font-color);
+    border-bottom: 2px solid var(--course-class-schedule-selected-tab-border-color);
+}
+
+div.button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    align-self: stretch;
+}

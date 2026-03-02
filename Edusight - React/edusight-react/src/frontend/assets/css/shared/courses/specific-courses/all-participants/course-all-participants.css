@@ -1,0 +1,325 @@
+:root {
+    /* Font */
+    --courses-all-participants-filter-intake-font-color: #2F2F2F;
+    --courses-all-participants-filter-intake-option-font-color: #000;
+    --courses-all-participants-paging-layout-font-color: #686868;
+    --courses-all-participants-tab-font-color: #686868;
+    /* --courses-all-participants-selected-tab-font-color: #5FA1FF; */
+    --courses-all-participants-status-font-color: #FFF;
+    --courses-all-participants-paging-layout-current-font-color: #2F2F2F;
+    /* Color */
+    --courses-all-participants-item-background-color: #FFF;
+    --courses-all-participants-search-icon-color: #000000;
+    --courses-all-participants-search-border-color: #000;
+    --courses-all-participants-filter-intake-background-color: #D5D5D5;
+    --courses-all-participants-filter-intake-option-background-color: #FFF;
+    --courses-all-participants-filter-intake-arrow-color: #2F2F2F;
+    --courses-all-participants-detailed-info-arrow-color: #686868;
+    --courses-all-participants-paging-layout-arrow-background-color: #B4D3FF;
+    --courses-all-participants-paging-layout-current-background-color: #90BEFF;
+    --courses-all-participants-status-at-risk-background-color: #BD2020;
+    --courses-all-participants-status-special-case-background-color: #FFAA0D;
+    --courses-all-participants-tab-border-color: #686868;
+    --courses-all-participants-selected-tab-border-color: #5FA1FF;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --courses-all-participants-filter-intake-font-color: #FFF;
+    --courses-all-participants-paging-layout-font-color: #FFFFFFCC;
+    --courses-all-participants-paging-layout-current-font-color: #FFF;
+    /* Color */
+    --courses-all-participants-item-background-color: #222529;
+    --courses-all-participants-search-icon-color: #FFFFFF;
+    --courses-all-participants-search-border-color: #FFFFFF;
+    --courses-all-participants-filter-intake-background-color: #686868;
+    --courses-all-participants-filter-intake-arrow-color: #FFF;
+    --courses-all-participants-detailed-info-arrow-color: #FFFFFF9E;
+    --courses-all-participants-paging-layout-arrow-background-color: #7db3ff;
+    --courses-all-participants-paging-layout-current-background-color: #3981BB;
+}
+
+.courses-all-participants-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.courses-all-participants-header {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+/* Search & Filter */
+
+.courses-all-participants-search-container {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 1px solid var(--courses-all-participants-search-border-color);
+}
+
+.courses-all-participants-search-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.courses-all-participants-search-input {
+    background: transparent;
+    outline: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+    color: var(--primary-font-color);
+    width: 100%;
+}
+
+.courses-all-participants-search-input:focus {
+    outline: none;
+}
+
+.courses-all-participants-search-icon {
+    width: 30px;
+    height: 30px;
+    aspect-ratio: 1/1;
+    fill: var(--courses-all-participants-search-icon-color);
+}
+
+.courses-all-participants-filter-intake-container {
+    position: relative;
+    width: 200px;
+}
+
+.courses-all-participants-filter-intake {
+    appearance: none;
+    border: none;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: var(--courses-all-participants-filter-intake-background-color);
+    padding: 0 40px;
+    color: var(--courses-all-participants-filter-intake-font-color);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    background-size: 15px;
+    outline: none;
+    box-shadow: none;
+}
+
+.courses-all-participants-filter-intake option {
+    background-color: var(--courses-all-participants-filter-intake-option-background-color);
+    color: var(--courses-all-participants-filter-intake-option-font-color);
+}
+
+.courses-all-participants-filter-down-arrow {
+    width: 15px;
+    height: 7.5px;
+    stroke-width: 2px;
+    stroke: var(--courses-all-participants-filter-intake-arrow-color);
+}
+
+.courses-all-participants-filter-intake:focus,
+.courses-all-participants-filter-intake:active {
+    outline: none;
+}
+
+
+/* Academic coordinator - Tab
+.courses-all-participants-tab-section {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+}
+
+.courses-all-participants-tab {
+    display: flex;
+    width: 560px;
+    height: 70px;
+    padding: 30px 102px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid var(--courses-all-participants-tab-border-color);
+    background: rgba(217, 217, 217, 0.00);
+}
+
+#courses-all-participants-student-tab {
+    border-bottom: 2px solid var(--courses-all-participants-selected-tab-border-color);
+}
+
+.courses-all-participants-tab-header {
+    color: var(--courses-all-participants-tab-font-color);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+#courses-all-participants-student-tab-header {
+    color: var(--courses-all-participants-selected-tab-font-color);
+} */
+
+/* All Participants */
+.courses-all-participants-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+}
+
+/* Participant's info */
+
+.courses-all-participants-item {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--courses-all-participants-item-background-color);
+    text-decoration: none;
+    color: var(--primary-font-color);
+}
+
+.courses-participant-profile {
+    width: 60px;
+    height: 60px;
+    aspect-ratio: 1/1;
+    border-radius: 60px;
+}
+
+.courses-participant-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1 0 0;
+}
+
+.courses-participant-name-intake {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: 400;
+    text-align: right;
+}
+
+.courses-participant-name {
+    font-size: 16px;
+    letter-spacing: 1.6px;
+}
+
+.courses-participant-intake {
+    font-size: 13px;
+    letter-spacing: 1.3px;
+}
+
+.courses-participant-detailed-info-right-arrow {
+    width: 44px;
+    height: 44px;
+    aspect-ratio: 1/1;
+    stroke: var(--courses-all-participants-detailed-info-arrow-color);
+}
+
+/* Paging Layout */
+.courses-all-participants-paging-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.courses-all-participants-paging-layout-left-arrow, .courses-all-participants-paging-layout-right-arrow {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    background: var(--courses-all-participants-paging-layout-arrow-background-color);
+    border-radius: 100%;
+    stroke: var(--courses-all-participants-paging-layout-font-color);
+    cursor: pointer;
+}
+
+.courses-all-participants-paging-layout-numbers {
+    width: 30px;
+    height: 30px;
+    color: var(--courses-all-participants-paging-layout-font-color);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+    flex-shrink: 0;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.courses-all-participants-paging-layout-numbers:hover {
+    background: var(--courses-all-participants-paging-layout-current-background-color);
+    border-radius: 100%;
+}
+
+.courses-all-participants-paging-layout-numbers.active {
+    color: var(--courses-all-participants-paging-layout-current-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    background: var(--courses-all-participants-paging-layout-current-background-color);
+    border-radius: 100%;
+}
+
+/* #courses-all-participants-paging-layout-current-page {
+    color: #2F2F2F;
+    font-size: 16px;
+    font-weight: 700;
+    background: var(--courses-all-participants-paging-layout-current-background-color);
+    border-radius: 100%;
+} */
+
+/* Participant Status */
+
+.courses-participant-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.courses-participant-status-text {
+    display: flex;
+    padding: 3px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+#courses-participant-at-risk {
+    background: var(--courses-all-participants-status-at-risk-background-color);
+}
+
+.courses-participant-status-text {
+    color: var(--courses-all-participants-status-font-color);
+    text-align: right;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+#courses-participant-special-case {
+    background: var(--courses-all-participants-status-special-case-background-color);
+}

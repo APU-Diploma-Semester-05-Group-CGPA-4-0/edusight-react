@@ -1,0 +1,536 @@
+[data-theme='dark'] {
+
+    .course-at-risk-student-personal-info,
+    .course-at-risk-student-grade-average,
+    .course-at-risk-student-grade-chart {
+        background-color: #222529;
+    }
+
+    .course-at-risk-student-path a,
+    .course-at-risk-student-path p {
+        color: #FFFFFF;
+    }
+
+    .course-at-risk-student-path svg path {
+        stroke: #FFFFFF;
+    }
+
+    .course-at-risk-student-issue-description p {
+        color: rgba(255, 255, 255, 0.8);
+    }
+
+    .course-at-risk-student-attendance-table,
+    .course-at-risk-student-grade-table,
+    .course-at-risk-student-attendance-table th,
+    .course-at-risk-student-grade-table th {
+        border-color: rgba(255, 255, 255, 0.8);
+    }
+
+    .course-at-risk-student-attendance-table td,
+    .course-at-risk-student-grade-table td {
+        border-color: rgba(255, 255, 255, 0.8);
+        background-color: #222529;
+    }
+}
+
+.course-at-risk-student-main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100vw;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.course-at-risk-student-upper-content {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #C9C4C4;
+}
+
+.course-at-risk-student-path {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-path svg {
+    width: 10px;
+    height: 20px;
+    aspect-ratio: 1/2;
+    stroke-width: 1px;
+    stroke: #000;
+}
+
+.course-at-risk-student-path a,
+.course-at-risk-student-specific-student {
+    color: #000;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.course-at-risk-student-title {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-name {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+.course-at-risk-student-tag {
+    display: flex;
+    height: 36px;
+    padding: 3px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: #CA0303;
+    color: #FFF;
+    font-weight: 700;
+}
+
+.course-at-risk-student-personal-info {
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #FFF;
+}
+
+.course-at-risk-student-info-details {
+    display: flex;
+    align-items: flex-start;
+    gap: 70px;
+    flex: 1 0 0;
+}
+
+.course-at-risk-student-img {
+    width: 160px;
+    height: 160px;
+    aspect-ratio: 1/1;
+    border-radius: 160px;
+    object-fit: cover;
+}
+
+.course-at-risk-student-info-box1,
+.course-at-risk-student-info-box2 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.course-at-risk-student-info-title-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.course-at-risk-student-info-title,
+.course-at-risk-student-info-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.course-at-risk-student-info-title {
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-info-colon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.course-at-risk-student-info2-name,
+.course-at-risk-student-info2-levelstudy,
+.course-at-risk-student-info2-duration,
+.course-at-risk-student-info2-status {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+    font-size: 14px;
+}
+
+.course-at-risk-student-info2-name-box,
+.course-at-risk-student-info2-levelstudy-box,
+.course-at-risk-student-info2-duration-box,
+.course-at-risk-student-info2-status-box {
+    display: flex;
+    min-width: 170px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-at-risk-student-issues-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-issues {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    font-size: 14px;
+    line-height: 28px;
+    /* 200% */
+    letter-spacing: 2.1px;
+}
+
+.course-at-risk-student-issues-atRisk,
+.course-at-risk-student-issues-specialCase {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    flex: 1 0 0;
+}
+
+.course-at-risk-student-issues-atRisk.full-width {
+    flex: 1 1 100%;
+}
+
+.course-at-risk-student-issues-atRisk-details,
+.course-at-risk-student-issues-specialCase-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-issue-title {
+    display: flex;
+    padding: 10px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.course-at-risk-student-issues-atRisk .course-at-risk-student-issue-title {
+    border: 0.5px solid var(--system-red-border);
+    background: var(--system-red-bg);
+    color: var(--system-red-font-color);
+}
+
+.course-at-risk-student-issue-description {
+    display: flex;
+    padding: 0px 10px;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    color: #686868;
+}
+
+.course-at-risk-student-issue-description p:first-of-type {
+    min-width: 115px;
+    font-weight: 700;
+}
+
+.course-at-risk-student-issues-specialCase .course-at-risk-student-issue-title {
+    border: 0.5px solid var(--system-orange-border);
+    background: var(--system-orange-bg);
+    color: var(--system-orange-font-color);
+}
+
+.course-at-risk-student-issues-flag {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 2.1px;
+}
+
+.course-at-risk-student-attendance,
+.course-at-risk-student-grades {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #C9C4C4;
+}
+
+.course-at-risk-student-attendance-title,
+.course-at-risk-student-grade-title,
+.course-at-risk-student-solution-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 3.2px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-attendance-rate,
+.course-at-risk-student-grade-rate {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.course-at-risk-student-attendance-table,
+.course-at-risk-student-grade-table {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    background-color: #fff;
+}
+
+.course-at-risk-student-attendance-table th,
+.course-at-risk-student-grade-table th,
+.course-at-risk-student-attendance-table td,
+.course-at-risk-student-grade-table td {
+    min-width: 190px;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid #2F2F2F;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.course-at-risk-student-attendance-table th,
+.course-at-risk-student-grade-table th {
+    align-self: stretch;
+    background: #686868;
+    color: #FFF;
+}
+
+.course-at-risk-student-attendance-table .course-at-risk-student-attendance-topic {
+    width: 100%;
+    max-width: 650px;
+    text-align: left;
+}
+
+.course-at-risk-student-attendance-status-absent {
+    color: var(--system-red-font-color);
+    background-color: var(--system-red-bg);
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-attendance-status-present {
+    background: var(--system-green-bg);
+    color: var(--system-green-font-color);
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-attendance-status-late {
+    background: var(--system-orange-bg);
+    color: var(--system-orange-font-color);
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-average-chart {
+    display: flex;
+    height: 380px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-grade-average {
+    display: flex;
+    width: 375px;
+    height: 380px;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    border-radius: 5px;
+    background: #FFF;
+}
+
+.course-at-risk-student-grade-average-upper-content {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.course-at-risk-student-grade-average-box {
+    display: flex;
+    width: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 24px;
+}
+
+.course-at-risk-student-grade-average-result {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: 12.8px;
+}
+
+.course-at-risk-student-grade-average-lower-content {
+    display: flex;
+    position: relative;
+    height: 80px;
+    padding: 9px 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-shrink: 0;
+    align-self: stretch;
+    background: var(--system-red-bg);
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: var(--system-red-font-color);
+    font-size: 15px;
+}
+
+.course-at-risk-student-grade-average-lower-content p {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.course-at-risk-student-grade-average-progress-bar {
+    height: 4px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-radius: 0px 5px 5px 5px;
+    background-color: var(--system-red-font-color);
+}
+
+.course-at-risk-student-grade-chart {
+    display: flex;
+    width: 690px;
+    padding: 20px 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #FFF;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-grade-table th {
+    min-width: unset;
+}
+
+.course-at-risk-student-grade-table .course-at-risk-student-grade-topic {
+    width: 100%;
+    max-width: 650px;
+    text-align: left;
+    letter-spacing: 1.2px;
+}
+
+.course-at-risk-student-grade-table .course-at-risk-student-grade-status {
+    min-width: 190px;
+}
+
+.course-at-risk-student-grade-status-bad {
+    background: var(--system-red-bg);
+    color: var(--system-red-font-color);
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-grade-status-good {
+    background: var(--system-green-bg);
+    color: var(--system-green-font-color);
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-at-risk-student-solution-box {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-at-risk-student-solution {
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 5px;
+    border: 0.5px solid var(--system-green-border);
+    background: var(--system-green-bg);
+    line-height: 28px;
+    /* 175% */
+    letter-spacing: 2.4px;
+}
+
+.course-at-risk-student-solution-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    align-self: stretch;
+    color: var(--system-green-font-color);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.course-at-risk-student-solution-level {
+    font-weight: 700;
+}
+
+.course-at-risk-student-solution-date {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    align-self: stretch;
+    color: #9A9A9A;
+    font-size: 14px;
+}

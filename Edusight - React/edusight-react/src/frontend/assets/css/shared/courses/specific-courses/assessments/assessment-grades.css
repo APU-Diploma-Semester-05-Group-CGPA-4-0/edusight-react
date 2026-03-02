@@ -1,0 +1,530 @@
+:root {
+    /* Font */
+    --assessment-grades-filter-intake-font-color: #2F2F2F;
+    --assessment-grades-action-button-font-color: #FFF;
+    --assessment-grades-student-list-info-font-color: #000;
+    --assessment-grades-student-status-font-color: #CA0303;
+    --assessment-grades-overall-performance-blue-font-color: #5983E0;
+    --assessment-grades-overall-performance-graded-font-color: #26B667;
+    --assessment-grades-overall-performance-not-graded-font-color: #CA0303;
+    --assessment-grades-filter-intake-option-font-color: #000;
+    /* Color */
+    --assessment-grades-header-right-arrow-color: #000;
+    --assessment-grades-header-border-color: #D1D1D1;
+    --assessment-grades-description-background-color: #FFF;
+    --assessment-grades-description-edit-icon-color: #000;
+    --assessment-grades-search-icon-color: #000000;
+    --assessment-grades-search-border-color: #000;
+    --assessment-grades-filter-intake-background-color: #D5D5D5;
+    --assessment-grades-filter-intake-arrow-color: #2F2F2F;
+    --assessment-grades-action-button-color: #3981BB;
+    --assessment-grades-student-item-background-color: #FFF;
+    --assessment-grades-filter-intake-option-background-color: #FFF;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --assessment-grades-filter-intake-font-color: #FFF;
+    --assessment-grades-student-list-info-font-color: #FFF;
+    /* Color */
+    --assessment-grades-header-right-arrow-color: #FFF;
+    --assessment-grades-description-background-color: #222529;
+    --assessment-grades-description-edit-icon-color: #FFF;
+    --assessment-grades-search-icon-color: #FFFFFF;
+    --assessment-grades-search-border-color: #FFFFFF;
+    --assessment-grades-filter-intake-background-color: #686868;
+    --assessment-grades-filter-intake-arrow-color: #FFF;
+    --assessment-grades-student-item-background-color: #222529;
+}
+
+.assessment-grades-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.assessment-grades-header-container {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid var(--assessment-grades-header-border-color);
+}
+
+/* Navigation */
+.assessment-grades-header-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.assessment-grades-header-right-arrow {
+    width: 10px;
+    height: 20px;
+    aspect-ratio: 1/2;
+    stroke-width: 1px;
+    stroke: var(--assessment-grades-header-right-arrow-color);
+}
+
+#assessment-grades-header-previous-navigation {
+    color: var(--primary-font-color);
+    text-decoration: none;
+}
+
+/* Title */
+.assessment-grades-header-title {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+/* Assessment Description */
+.assessment-grades-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex: 1 0 0;
+    align-self: stretch;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+    letter-spacing: 1.4px;
+    flex: 1 0 0;
+}
+
+/* Assessment Description Editor */
+.assessment-grades-description-container {
+    display: flex;
+    padding: 20px 25px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--assessment-grades-description-background-color);
+}
+
+.assessment-grades-description-header-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.assessment-grades-description-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1 0 0;
+}
+
+.assessment-grades-description-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: right;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.assessment-grades-description-edit-icon {
+    width: 20px;
+    height: 20px;
+    aspect-ratio: 1/1;
+    fill: var(--assessment-grades-description-edit-icon-color);
+}
+
+/* Content */
+.assessment-grades-content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.assessment-grades-content-title {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+    align-self: stretch;
+}
+
+/* Search & Filter */
+
+.assessment-grades-search-container {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 1px solid var(--assessment-grades-search-border-color);
+}
+
+.assessment-grades-search-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.assessment-grades-search-input {
+    background: transparent;
+    outline: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+    color: var(--primary-font-color);
+}
+
+.assessment-grades-search-input:focus {
+    outline: none;
+}
+
+.assessment-grades-search-icon {
+    width: 30px;
+    height: 30px;
+    aspect-ratio: 1/1;
+    fill: var(--assessment-grades-search-icon-color);
+}
+
+.assessment-grades-filter-intake {
+    appearance: none;
+    border: none;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: var(--assessment-grades-filter-intake-background-color);
+    padding: 0 40px;
+    color: var(--assessment-grades-filter-intake-font-color);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    background-size: 15px;
+    outline: none;
+    box-shadow: none;
+}
+
+.assessment-grades-filter-intake-text {
+    color: var(--assessment-grades-filter-intake-font-color);
+    text-align: right;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.assessment-grades-filter-down-arrow {
+    width: 15px;
+    height: 7.5px;
+    stroke-width: 2px;
+    stroke: var(--assessment-grades-filter-intake-arrow-color);
+}
+
+.assessment-grades-filter-intake option {
+    background-color: var(--assessment-grades-filter-intake-option-background-color);
+    color: var(--assessment-grades-filter-intake-option-font-color);
+}
+
+/* Action Button */
+.assessment-grades-action-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.assessment-grades-action-button {
+    display: flex;
+    padding: 15px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: none;
+    background: var(--assessment-grades-action-button-color);
+    color: var(--assessment-grades-action-button-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+/* Attendance Student List */
+.assessment-grades-student-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.assessment-grades-attendance-overview-details-text {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.1px;
+}
+
+.assessment-grades-student-item {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--assessment-grades-student-item-background-color);
+}
+
+.assessment-grades-student-profile {
+    width: 60px;
+    height: 60px;
+    aspect-ratio: 1/1;
+    border-radius: 60px;
+}
+
+.assessment-grades-student-name-intake {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 0 0;
+    color: var(--assessment-grades-student-list-info-font-color);
+    text-align: right;
+    font-weight: 400;
+}
+
+.assessment-grades-student-name {
+    font-size: 16px;
+    letter-spacing: 1.6px;
+}
+
+.assessment-grades-student-intake {
+    font-size: 13px;
+    letter-spacing: 1.3px;
+}
+
+.assessment-grades-student-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--assessment-grades-student-status-font-color);
+    text-align: right;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Academic Coordinator */
+.assessment-grades-overall-performance-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 100%;
+}
+
+.assessment-grades-overall-performance-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+#assessment-grades-overall-performance-total-student, #assessment-grades-overall-performance-average-grade {
+    color: var(--assessment-grades-overall-performance-blue-font-color);
+}
+
+#assessment-grades-overall-performance-graded {
+    color: var(--assessment-grades-overall-performance-graded-font-color);
+}
+
+#assessment-grades-overall-performance-not-graded {
+    color: var(--assessment-grades-overall-performance-not-graded-font-color);
+}
+
+.assessment-grades-edit-input {
+    font-family: inherit;
+    outline: none;
+}
+
+.assessment-grades-edit-input:focus {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.assessment-grades-student-status {
+    min-width: 100px;
+    text-align: center;
+}
+
+/* Grade editing input styles only */
+.assessment-grades-edit-input {
+    padding: 4px 8px;
+    border: none;
+    border-radius: 4px;
+    width: 80px;
+    text-align: center;
+    font-size: 14px;
+    background-color: transparent !important;
+    color: inherit;
+    outline: none;
+}
+
+.assessment-grades-edit-input:hover {
+    cursor: text;
+}
+
+.assessment-grades-edit-input:focus {
+    outline: none;
+    border: none;
+}
+
+/* Grade editing styles */
+.assessment-grades-edit-input {
+    color: var(--primary-font-color) !important;
+    /* background-color: #333 !important;
+    border: 1px solid #555 !important; */
+    border-radius: 4px !important;
+    padding: 4px 8px !important;
+    outline: none !important;
+    font-size: inherit;
+    font-family: inherit;
+    min-width: 60px;
+}
+
+/* .assessment-grades-edit-input:focus {
+    border-color: #007bff !important;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25) !important;
+} */
+
+/* Grade status text styles */
+.assessment-grades-status-text {
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    background-color: transparent;
+    cursor: default;
+    margin: 0;
+    font-weight: 700;
+}
+
+/* Editable grade text */
+.assessment-grades-status-text.editable {
+    cursor: pointer;
+}
+
+/* .assessment-grades-status-text.editable:hover {
+    background-color: #f8f9fa;
+} */
+
+/* Grade color classes */
+.assessment-grades-status-text.grade-pass {
+    color: #28a745;
+}
+
+.assessment-grades-status-text.grade-fail {
+    color: #dc3545;
+}
+
+/* Update button disabled state */
+/* .assessment-grades-action-button.disabled {
+    background-color: #6c757d !important;
+    color: white !important;
+    cursor: not-allowed !important;
+    opacity: 0.65;
+}
+
+.assessment-grades-action-button.disabled:hover {
+    background-color: #6c757d !important;
+} */
+
+/* Loading and empty states */
+/* .assessment-grades-loading {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6c757d;
+    font-style: italic;
+} */
+
+.assessment-grades-no-students {
+    text-align: center;
+    padding: 40px 20px;
+    font-style: italic;
+}
+
+/* Student item layout improvements */
+.assessment-grades-student-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    transition: background-color 0.2s ease;
+}
+
+
+.assessment-grades-student-item:last-child {
+    border-bottom: none;
+}
+
+.assessment-grades-student-profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .assessment-grades-student-item {
+        padding: 12px;
+    }
+    
+    .assessment-grades-student-profile {
+        width: 40px;
+        height: 40px;
+        margin-right: 12px;
+    }
+    
+    .assessment-grades-student-name {
+        font-size: 0.95em;
+    }
+    
+    .assessment-grades-student-intake {
+        font-size: 0.85em;
+    }
+    
+    .assessment-grades-status-text {
+        font-size: 0.9em;
+    }
+    
+    .assessment-grades-edit-input {
+        font-size: 0.9em;
+        min-width: 50px;
+    }
+}

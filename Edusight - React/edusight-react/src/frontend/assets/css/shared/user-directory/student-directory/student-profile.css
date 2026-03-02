@@ -1,0 +1,254 @@
+[data-theme='dark'] {
+    .student-profile-header1 svg {
+        filter: invert(1);
+    }
+
+    .student-profile-demographic, .student-profile-programme, .student-profile-special-case {
+        background-color: #222529;
+    }
+
+    th, td {
+    border-color: white;
+
+}
+}
+
+/* ================================================== Student Profile Header ================================================== */
+.student-profile-header1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    font-size: 20px;
+}
+
+.student-profile-header1 svg {
+    width: 10px;
+    height: 20px;
+    aspect-ratio: 1/2;
+}
+
+.student-profile-header2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.student-profile-at-risk-tag {
+    background-color: #CA0303;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    height: 36px;
+    padding: 3px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-profile-special-case-tag {
+    background-color: #FFAA0D;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    height: 36px;
+    padding: 3px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+/* ================================================== Student Profile Demographic ================================================== */
+.student-profile-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #D1D1D1;
+}
+
+.student-profile-demographic {
+    display: flex;
+    padding: 30px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.student-profile-default-profile {
+    border-radius: 50%;
+}
+
+.student-profile-demographic-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: 25px;
+    width: 351px;
+}
+
+.demographic-value {
+    overflow-wrap: break-word;
+}
+
+.student-demographic-name, .student-demographic-tp-number, .student-demographic-intake,
+.student-demographic-email, .student-demographic-gender, .student-demographic-at-risk-flag-frequency {
+    display: flex;
+    gap: 18px;
+    flex: 1;
+    align-self: stretch;
+}
+
+.student-profile-info-label {
+    display: flex;
+    justify-content: space-between;
+    width: 230px;
+}
+/* =================================== Student Profile Programme and Special Case=================================== */
+.student-profile-main-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.student-profile-programme, .student-profile-special-case {
+    display: flex;
+    padding: 15px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    background-color: white;
+    border-radius: 5px;
+    flex: 1 0 0;
+}
+
+.student-profile-programme {
+    height: 234px;
+}
+
+.student-profile-main-programme-entity {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.programme-label, .programme-colon {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+
+.student-profile-main-programme-value {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    width: 400px;
+}
+
+.student-profile-programme-info, .student-profile-special-case-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.student-profile-main-programme-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+}
+
+.programme-entity {
+    display: flex;
+    width: 130px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.programme-value {
+    flex: 1;
+}
+
+.student-profile-main-special-case-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    align-self: stretch;
+}
+
+.special-case-entity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 143px;
+}
+
+.special-case-value {
+    flex: 1;
+}
+/* =================================== Student Profile Attendance and Grade Table ===================================== */
+.student-profile-attendance, .student-profile-grades {
+    display: flex;
+    padding-bottom: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #C9C4C4;
+}
+
+table {
+    border-collapse: collapse;
+    align-self: stretch;
+}
+
+th {
+    background-color: #686868;
+    color: white;
+}
+
+th, td {
+    border: 2px solid #2F2F2F;
+    padding: 10px;
+}
+
+.student-profile-attendance-td3 {
+    text-align: center;
+    width: 324px;
+    background: var(--);
+}
+
+.student-profile-grade-td3, .student-profile-grade-td4, .student-profile-grade-td5 {
+    text-align: center;
+    width: 134px;
+}
+
+.student-profile-attendance-td3.pass {
+    background-color: var(--system-green-bg) !important;
+}
+
+.student-profile-attendance-td3.fail {
+    background-color: var(--system-red-bg) !important;
+}
+
+.student-profile-grade-td3.pass {
+    background-color: var(--system-green-bg) !important;
+}
+
+.student-profile-grade-td3.fail {
+    background-color: var(--system-red-bg) !important;
+}

@@ -1,0 +1,717 @@
+:root {
+    /* Font */
+    --course-assessments-assessment-info-font-color: #5983E0;
+    --course-assessments-threshold-met-font-color: #FF0004;
+    --course-assessments-item-average-marks-font-color: rgba(0, 0, 0, 0.30);
+    --course-assessments-reach-lecturer-button-font-color: #E61616;
+    /* Color */
+    --course-assessments-assessment-info-border-color: #80B7EB;
+    --course-assessments-assessment-info-background-color: #DDECFA;
+    --course-assessments-header-border-color: #D1D1D1;
+    --course-assessments-sub-background-color: #FFF;
+    --course-assessments-item-border-color: #D1D1D1;
+    --course-assessments-icon-color: #686868;
+    --course-assessments-reach-lecturer-right-arrow-color: #E61616;
+    --course-assessments-reach-lecturer-button-border-color: #ED7087;
+    --course-assessments-reach-lecturer-button-background-color: #FBE2E6;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --course-assessments-assessment-info-font-color: #D7E3FF;
+    --course-assessments-item-average-marks-font-color: rgba(255, 255, 255, 0.30);
+    /* Color */
+    --course-assessments-assessment-info-border-color: #0D8AFF;
+    --course-assessments-assessment-info-background-color: rgba(22, 114, 200, 0.70);
+    --course-assessments-sub-background-color: #222529;
+    --course-assessments-icon-color: #FFFFFF9E;
+}
+
+.course-assessments-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.course-assessments-header-section {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid var(--course-assessments-header-border-color);
+}
+
+.course-assessments-header {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+
+.course-assessments-assessment-info {
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    border: 0.5px solid var(--course-assessments-assessment-info-border-color);
+    background: var(--course-assessments-assessment-info-background-color);
+}
+
+.course-assessments-assessment-block {
+    color: var(--course-assessments-assessment-info-font-color);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 2.1px;
+    align-self: stretch;
+}
+
+.course-assessments-assessment-date, .course-assessments-assessment-requirement {
+    font-weight: 700;
+}
+
+.course-assessments-assessment-marker, .course-assessments-assessment-mathematical-operational {
+    font-weight: 400;
+}
+
+.course-assessments-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-assessments-subs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.course-assessments-sub-section {
+    display: flex;
+    padding: 20px 25px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--course-assessments-sub-background-color);
+}
+
+.course-assessments-sub-title {
+    text-align: right;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.course-assessments-items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.course-assessments-item {
+    display: flex;
+    padding: 15px 5px;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    /* border-bottom: 0.5px solid var(--course-assessments-item-border-color); */
+    text-decoration: none;
+    color: var(--primary-font-color);
+}
+
+.course-assessments-item-title-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 90%;
+}
+
+.course-assessments-item-icon {
+    width: 22.5px;
+    height: 25px;
+    fill: var(--course-assessments-icon-color);
+}
+
+.course-assessments-item-title {
+    text-align: right;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+}
+
+/* Academic Coordinator */
+.course-assessments-threshold-met {
+    color: var(--course-assessments-threshold-met-font-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    width: 231px;
+    height: 16px;
+}
+
+.course-assessments-item-average-marks-container {
+    display: flex;
+    align-items: center;
+}
+
+.course-assessments-item-average-marks {
+    color: var(--course-assessments-item-average-marks-font-color);
+    text-align: right;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.course-assessments-reach-lecturer-button-container {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 20px;
+    width: 30%;
+    align-self: flex-end;
+}
+
+.course-assessments-reach-lecturer-button {
+    display: flex;
+    width: auto;
+    height: 35px;
+    padding: 15px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 5px;
+    border: 1px solid var(--system-red-border);
+    background: var(--system-red-bg);
+    color: var(--system-red-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+.course-assessments-reach-lecturer-button:hover {
+    border: 1px solid var(--system-red-border);
+    background: var(--system-red-bg);
+    color: var(--system-red-font-color);
+}
+
+.course-assessments-reach-lecturer-right-arrow-color {
+    stroke: var(--course-assessments-reach-lecturer-right-arrow-color);
+}
+
+.assessment-grades-description-info-container {
+    width: 100%;
+}
+
+p.assessment-grades-description {
+    word-wrap: break-word !important;
+    word-break: break-word !important;
+    white-space: pre-wrap !important;
+    max-width: 100% !important;
+}
+
+.assessment-grades-description-edit {
+    width: 100% !important;
+    min-height: 80px;
+    max-height: 300px;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: inherit;
+    resize: none;
+    outline: none;
+    overflow-y: hidden;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+/* Assessment Item Wrapper with Delete Button */
+.course-assessments-item-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    width: 100%;
+    border-bottom: 0.5px solid var(--course-assessments-item-border-color);
+}
+
+.course-assessments-item-wrapper:hover .course-assessments-delete-btn {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Delete Button Styles */
+.course-assessments-delete-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ff4757;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease;
+    z-index: 10;
+    color: white;
+}
+
+.course-assessments-delete-btn:hover {
+    background: #ff3742;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.course-assessments-delete-btn:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+/* Adjust the main item to accommodate delete button */
+.course-assessments-item-wrapper .course-assessments-item {
+    flex: 1;
+    margin-bottom: 0;
+    padding-right: 50px; /* Make space for delete button */
+}
+
+/* Delete Confirmation Modal Styles */
+.delete-confirmation-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease;
+}
+
+.delete-confirmation-modal {
+    background: white;
+    border-radius: 12px;
+    padding: 0;
+    min-width: 400px;
+    max-width: 500px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    animation: slideIn 0.3s ease;
+}
+
+.delete-confirmation-header {
+    padding: 24px 24px 0 24px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 0;
+}
+
+.delete-confirmation-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    padding-bottom: 16px;
+}
+
+.delete-confirmation-body {
+    padding: 24px;
+}
+
+.delete-confirmation-body p {
+    margin: 0 0 12px 0;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.delete-confirmation-item-name {
+    font-weight: 600;
+    color: #1f2937;
+    background: #f3f4f6;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin: 12px 0;
+    font-style: italic;
+}
+
+.delete-confirmation-warning {
+    color: #dc2626;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.delete-confirmation-actions {
+    padding: 16px 24px 24px 24px;
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.delete-confirmation-cancel,
+.delete-confirmation-confirm {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+    font-size: 14px;
+}
+
+.delete-confirmation-cancel {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.delete-confirmation-cancel:hover {
+    background: #e5e7eb;
+}
+
+.delete-confirmation-confirm {
+    background: #dc2626;
+    color: white;
+}
+
+.delete-confirmation-confirm:hover {
+    background: #b91c1c;
+}
+
+.delete-confirmation-confirm:active {
+    transform: scale(0.98);
+}
+
+.delete-confirmation-cancel:active {
+    transform: scale(0.98);
+}
+
+.course-assessments-deadline-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 123, 255, 0.2);
+}
+
+/* Ensure the item wrapper has proper spacing for both buttons */
+.course-assessments-item-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.course-assessments-item {
+    flex: 1;
+}
+
+/* Style both delete and deadline buttons consistently */
+.course-assessments-delete-btn,
+.course-assessments-deadline-btn {
+    flex-shrink: 0;
+    margin-left: 8px;
+}
+
+button.course-assessments-deadline-btn {
+    display: flex;
+    background: var(--course-assessments-icon-color);
+    flex: 0;
+    border-radius: 100%;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 35px;
+    color: #fff;
+    opacity: 0;
+}
+
+.course-assessments-item-wrapper:hover button.course-assessments-deadline-btn {
+    opacity: 1;
+    transition: .2s ease;;
+}
+
+.course-assessments-delete-btn:hover {
+    background-color: #dc3545;
+    color: #fff;
+    /* transform: translateY(-1px); */
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2);
+}
+
+button.course-assessments-deadline-btn:hover {
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.2);
+    background: #4e80ee;
+    transform: scale(1.1);
+}
+
+.assessment-grades-due-date-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.assessment-grades-due-date {
+    font-size: var(--timeline-font-size);
+    color: var(--secondary-font-color);
+    margin: 0;
+    text-align: right;
+    width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .delete-confirmation-modal {
+        min-width: 90vw;
+        margin: 20px;
+    }
+    
+    .course-assessments-delete-btn {
+        width: 28px;
+        height: 28px;
+        right: 8px;
+    }
+    
+    .course-assessments-item-wrapper .course-assessments-item {
+        padding-right: 40px;
+    }
+}
+
+/* Ensure delete button appears above other content */
+.course-assessments-items {
+    position: relative;
+}
+
+
+/* Expandable FAB */
+/* ExpandableFAB.css */
+.fab-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+}
+
+.fab-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: 999;
+}
+
+.fab-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 12px;
+}
+
+.fab-menu-item {
+    display: flex;
+    align-items: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(32px);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fab-menu-item.expanded {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+}
+
+.fab-menu-item:nth-child(1).expanded {
+    transition-delay: 0ms;
+}
+
+.fab-menu-item:nth-child(2).expanded {
+    transition-delay: 50ms;
+}
+
+.fab-menu-item:nth-child(3).expanded {
+    transition-delay: 100ms;
+}
+
+.fab-label {
+    color: var(--primary-font-color);
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-right: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    font-weight: bold;
+    /* box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); */
+}
+
+.fab-button {
+    width: 56px;
+    height: 56px;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #374151;
+    z-index: 1001;
+}
+
+.fab-button:hover {
+    background-color: #f9fafb;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+
+.fab-button svg {
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.fab-button:hover svg {
+    transform: scale(1.1);
+}
+
+.fab-main {
+    width: 56px;
+    height: 56px;
+    background-color: #3b82f6;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+    position: relative;
+    z-index: 1001;
+}
+
+.fab-main:hover {
+    background-color: #2563eb;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.fab-main.expanded {
+    background-color: #60a5fa;
+    transform: rotate(45deg);
+}
+
+.fab-main.expanded:hover {
+    background-color: #3b82f6;
+}
+
+.fab-icon {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fab-main:hover .fab-icon:not(.expanded) {
+    transform: rotate(90deg);
+}
+
+.fab-main.expanded .fab-icon {
+    transform: rotate(0deg);
+}
+
+/* Icon styles */
+.icon-plus {
+    font-size: 24px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-plus::before {
+    content: '+';
+}
+
+.icon-close {
+    font-size: 24px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-close::before {
+    content: '×';
+}
+
+/* SVG icon containers */
+.icon-assessment,
+.icon-assignment,
+.icon-examination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+button.fab-main {
+    right: 0;
+    position: absolute;
+    bottom: 15px;
+}
+
+div.fab-menu {
+    position: absolute;
+    right: 0;
+    bottom: 80px;
+    display: flex;
+    align-items: end;
+    z-index: 1001;
+}
+
+

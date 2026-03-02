@@ -1,0 +1,192 @@
+[data-theme='dark'] {
+    .at-risk-student-title {
+        color: #FFFFFF;
+    }
+
+    .at-risk-student-search-bar {
+        border-color: #FFFFFF;
+    }
+
+    .at-risk-student-search-bar input {
+        color: #FFF;
+        caret-color: #FFF;
+    }
+
+    .at-risk-student-search-bar input::placeholder {
+        color: #FFF;
+    }
+
+    .at-risk-student-search-bar svg path {
+        fill: #FFF;
+    }
+
+    .at-risk-student-student,
+    .at-risk-student-profile-img img {
+        background-color: #222529;
+    }
+
+    .at-risk-student-search-section select {
+        background-color: #686868;
+        color: #FFFFFF;
+    }
+}
+
+div.at-risk-student-main-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+}
+
+.at-risk-student-upper-content {
+    display: flex;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid #D1D1D1;
+}
+
+.at-risk-student-title {
+    color: black;
+    font-size: 32px;
+    font-family: Century Gothic;
+    font-weight: 700;
+    letter-spacing: 3.20px;
+    word-wrap: break-word;
+    align-self: stretch;
+}
+
+.at-risk-student-description {
+    padding: 20px 30px;
+    align-self: stretch;
+    color: var(--system-red-font-color);
+    font-family: "Century Gothic";
+    text-align: justify;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* 200% */
+    letter-spacing: 2.1px;
+    border-radius: 5px;
+    border: 0.5px solid var(--system-red-border);
+    background: var(--system-red-bg);
+}
+
+.at-risk-student-search-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.at-risk-student-search-bar {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    text-align: left;
+    font-size: 16px;
+    letter-spacing: 1.6px;
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+.at-risk-student-search-bar input {
+    font-size: 16px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    caret-color: black;
+    letter-spacing: 1.6px;
+}
+
+.at-risk-student-search-bar input::placeholder {
+    color: #000;
+}
+
+.at-risk-student-filter {
+    appearance: none;
+    display: flex;
+    padding: 10px 60px 10px 35px;
+    justify-content: center;
+    align-items: center;
+    gap: 41px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: normal;
+    letter-spacing: 1.6px;
+    border-radius: 5px;
+    background: #D5D5D5;
+    border: none;
+    background-image: url('../../../svg/dropdown-arrow.svg');
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    background-size: 14px;
+    outline: none;
+}
+
+.at-risk-student-student-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    padding-bottom: 50px;
+}
+
+.at-risk-student-empty-student-list {
+    padding-top: 30px;
+    font-size: 25px;
+    font-style: italic;
+    color: #686868;
+    letter-spacing: 1.6px;
+}
+
+.at-risk-student-student {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: #FFF;
+    cursor: pointer;
+}
+
+.at-risk-student-profile-image img {
+    width: 60px;
+    height: 60px;
+    aspect-ratio: 1/1;
+    border-radius: 60px;
+    object-fit: cover;
+}
+
+.at-risk-student-student-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 0 0;
+}
+
+.at-risk-student-name-intake,
+.at-risk-student-flag {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    text-align: right;
+    font-size: 16px;
+    line-height: normal;
+    letter-spacing: 1.6px;
+    white-space: normal;
+    overflow-wrap: break-word;
+}

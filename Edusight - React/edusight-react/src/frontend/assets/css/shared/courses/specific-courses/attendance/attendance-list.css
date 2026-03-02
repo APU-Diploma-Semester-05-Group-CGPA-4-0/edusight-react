@@ -1,0 +1,437 @@
+:root {
+    /* Font */
+    --attendance-list-filter-intake-font-color: #2F2F2F;
+    --attendance-list-action-button-font-color: #FFF;
+    --attendance-list-student-list-info-font-color: #FFF;
+    --attendance-list-filter-intake-option-font-color: #000;
+    /* Color */
+    --attendance-list-header-right-arrow-color: #000;
+    --attendance-list-header-border-color: #D1D1D1;
+    --attendance-list-search-icon-color: #000000;
+    --attendance-list-search-border-color: #000;
+    --attendance-list-filter-intake-background-color: #D5D5D5;
+    --attendance-list-filter-intake-arrow-color: #2F2F2F;
+    --attendance-list-action-button-color: #3981BB;
+    --attendance-list-attendance-overview-background-color: #FFF;
+    --attendance-list-attendance-overview-details-icon-color: #686868;
+    --attendance-list-attendance-overview-chart-remark-absent-fill-color: #FBE9E9;
+    --attendance-list-attendance-overview-chart-remark-absent-stroke-color: #E97370;
+    --attendance-list-attendance-overview-chart-remark-present-fill-color: #E2F2F2;
+    --attendance-list-attendance-overview-chart-remark-present-stroke-color: #8FCDCE;
+    --attendance-list-attendance-overview-chart-remark-late-fill-color: #FFECAC;
+    --attendance-list-attendance-overview-chart-remark-late-stroke-color: #FFC800;
+    --attendance-list-student-present-background-color: #05940A;
+    --attendance-list-student-absent-background-color: #CA0303;
+    --attendance-list-student-late-background-color: #DF9603;
+    --attendance-list-filter-intake-option-background-color: #FFF;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --attendance-list-filter-intake-font-color: #FFF;
+    /* Color */
+    --attendance-list-header-right-arrow-color: #FFF;
+    --attendance-list-search-icon-color: #FFFFFF;
+    --attendance-list-search-border-color: #FFFFFF;
+    --attendance-list-filter-intake-background-color: #686868;
+    --attendance-list-filter-intake-arrow-color: #FFF;
+    --attendance-list-attendance-overview-background-color: #222529;
+    --attendance-list-attendance-overview-details-icon-color: #FFFFFF9E;
+}
+
+.attendance-list-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.attendance-list-header-container {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid var(--attendance-list-header-border-color);
+}
+
+/* Navigation */
+.attendance-list-header-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.attendance-list-header-right-arrow {
+    width: 10px;
+    height: 20px;
+    aspect-ratio: 1/2;
+    stroke-width: 1px;
+    stroke: var(--attendance-list-header-right-arrow-color);
+}
+
+#attendance-list-header-previous-navigation {
+    color: var(--primary-font-color);
+    text-decoration: none;
+}
+
+/* Title */
+.attendance-list-header-title {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+/* Search & Filter */
+
+.attendance-list-search-container {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 1px solid var(--attendance-list-search-border-color);
+}
+
+.attendance-list-search-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.attendance-list-search-input {
+    background: transparent;
+    outline: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+    color: var(--primary-font-color);
+}
+
+.attendance-list-search-input:focus {
+    outline: none;
+}
+
+.attendance-list-search-icon {
+    width: 30px;
+    height: 30px;
+    aspect-ratio: 1/1;
+    fill: var(--attendance-list-search-icon-color);
+}
+
+.attendance-list-filter-intake {
+    appearance: none;
+    border: none;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: var(--attendance-list-filter-intake-background-color);
+    padding: 0 40px;
+    color: var(--attendance-list-filter-intake-font-color);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    background-size: 15px;
+    outline: none;
+    box-shadow: none;
+}
+
+.attendance-list-filter-intake-text {
+    color: var(--attendance-list-filter-intake-font-color);
+    text-align: right;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.attendance-list-filter-intake option {
+    background-color: var(--attendance-list-filter-intake-option-background-color);
+    color: var(--attendance-list-filter-intake-option-font-color);
+}
+
+.attendance-list-filter-down-arrow {
+    width: 15px;
+    height: 7.5px;
+    stroke-width: 2px;
+    stroke: var(--attendance-list-filter-intake-arrow-color);
+}
+
+/* Action Button */
+.attendance-list-action-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.attendance-list-action-button {
+    display: flex;
+    padding: 15px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: none;
+    background: var(--attendance-list-action-button-color);
+    color: var(--attendance-list-action-button-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+/* Attendance List Content */
+.attendance-list-content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+/* Attendance Overview */
+.attendance-list-attendance-overview {
+    display: flex;
+    padding: 25px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--attendance-list-attendance-overview-background-color);
+}
+
+.attendance-list-attendance-overview-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+.attendance-list-attendance-overview-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 100px; */
+}
+
+.attendance-list-attendance-overview-details-container {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.attendance-list-attendance-overview-details-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.attendance-list-attendance-overview-details-icon {
+    width: 30px;
+    height: 30px;
+    aspect-ratio: 1/1;
+    fill: var(--attendance-list-attendance-overview-details-icon-color);
+}
+
+/* Chart */
+.attendance-list-attendance-overview-chart-container {
+    /* display: flex;
+    align-items: center;
+    gap: 50px; */
+
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 520px;
+    height: 305px;
+}
+
+.attendance-list-attendance-overview-chart {
+    width: 220px;
+    height: 220px;
+}
+
+.attendance-list-attendance-overview-chart-remark-list {
+    display: flex;
+    width: 172px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.attendance-list-attendance-overview-chart-remark-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+
+.attendance-list-attendance-overview-chart-remark-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.1px;
+}
+
+.attendance-list-attendance-overview-chart-remark-icon {
+    width: 40px;
+    height: 14px;
+    stroke-width: 0.5px;
+}
+
+#attendance-list-attendance-overview-chart-remark-icon-absent {
+    fill: var(--attendance-list-attendance-overview-chart-remark-absent-fill-color);
+    stroke: var(--attendance-list-attendance-overview-chart-remark-absent-stroke-color);
+}
+
+#attendance-list-attendance-overview-chart-remark-icon-present {
+    fill: var(--attendance-list-attendance-overview-chart-remark-present-fill-color);
+    stroke: var(--attendance-list-attendance-overview-chart-remark-present-stroke-color);
+}
+
+#attendance-list-attendance-overview-chart-remark-icon-late {
+    fill: var(--attendance-list-attendance-overview-chart-remark-late-fill-color);
+    stroke: var(--attendance-list-attendance-overview-chart-remark-late-stroke-color);
+}
+
+.attendance-list-attendance-overview-chart-remark-data {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.1px;
+}
+
+/* Attendance Student List */
+.attendance-list-student-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.attendance-list-attendance-overview-details-text {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.1px;
+}
+
+.attendance-list-student-item {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+}
+
+.attendance-list-student-profile {
+    width: 60px;
+    height: 60px;
+    aspect-ratio: 1/1;
+    border-radius: 60px;
+}
+
+#attendance-list-student-present {
+    background: var(--attendance-list-student-present-background-color);
+}
+
+#attendance-list-student-absent {
+    background: var(--attendance-list-student-absent-background-color);
+}
+
+#attendance-list-student-late {
+    background: var(--attendance-list-student-late-background-color);
+}
+
+.attendance-list-student-name-intake {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 0 0;
+    color: var(--attendance-list-student-list-info-font-color);
+    text-align: right;
+    font-weight: 400;
+}
+
+.attendance-list-student-name {
+    font-size: 16px;
+    letter-spacing: 1.6px;
+}
+
+.attendance-list-student-intake {
+    font-size: 13px;
+    letter-spacing: 1.3px;
+}
+
+.attendance-list-student-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--attendance-list-student-list-info-font-color);
+    text-align: right;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.attendance-edit-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+.attendance-list-student-status-buttons {
+    display: flex;
+    gap: 3px;
+}
+
+.attendance-list-student-status-buttons button {
+    background: none;
+    background-color: none;
+    font-size: 16px;
+}
+
+.attendance-list-student-status-buttons button.active {
+    font-weight: bold;
+}
+
+.attendance-list-student-status-buttons button:hover {
+    background: none;
+    background-color: none;
+    font-weight: bold;
+}

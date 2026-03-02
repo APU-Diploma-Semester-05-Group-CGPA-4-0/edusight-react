@@ -1,0 +1,473 @@
+/* Notifications Component Styles */
+
+/* Container */
+.notifications-container {
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: var(--main-content-bg-color);
+    min-height: 100vh;
+    width: 100%;
+    padding: 50px;
+}
+
+/* Header */
+.notifications-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.header-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--secondary-font-color); /* text-gray-700 */
+}
+
+.header-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-font-color); /* text-gray-800 */
+}
+
+.unread-badge {
+    background-color: var(--system-red-font-color); /* bg-red-500 */
+    color: white;
+    font-size: 0.75rem;
+    border-radius: 9999px;
+    padding: 0.25rem 0.5rem;
+    min-width: 20px;
+    text-align: center;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.role-badge {
+    font-size: 0.875rem;
+    color: var(--system-gray-500);
+    text-transform: capitalize;
+    background-color: var(--system-gray-100);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+.mark-all-read-btn {
+    width: 250px;
+    padding: 0.5rem 1rem;
+    background-color: var(--system-blue-bg);
+    color: var(--primary-font-color);
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mark-all-read-btn:hover {
+    background-color: var(--system-blue-bg);
+}
+
+.refresh-btn {
+    padding: 0.25rem;
+    color: var(--secondary-font-color);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.refresh-btn:hover {
+    color: var(--secondary-font-color);
+}
+
+.refresh-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* Loading State */
+.loading-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.loading-spinner {
+    animation: spin 1s linear infinite;
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+    border: 2px solid transparent;
+    border-bottom-color: #2563eb; /* border-blue-600 */
+}
+
+.loading-text {
+    margin-left: 0.5rem;
+    color: var(--secondary-font-color); /* text-gray-600 */
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Error State */
+.error-container {
+    background-color: var(--system-red-bg); /* bg-red-50 */
+    border: 1px solid var(--system-red-border); /* border-red-200 */
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.error-content {
+    display: flex;
+    align-items: center;
+}
+
+.error-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--system-red-font-color); /* text-red-500 */
+    margin-right: 0.5rem;
+}
+
+.error-text {
+  color: var(--system-red-dark-font-color); /* text-red-700 */
+}
+
+.retry-btn {
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    background-color: var(--system-red-bg); /* bg-red-600 */
+    color: var(--primary-font-color);
+    border-radius: 0.25rem;
+    border: none;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.retry-btn:hover {
+  background-color: var(--system-red-bg); /* hover:bg-red-700 */
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.empty-icon {
+    width: 4rem;
+    height: 4rem;
+    color: var(--secondary-font-color); /* text-gray-300 */
+    margin: 0 auto 1rem;
+}
+
+.empty-title {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: var(--secondary-font-color); /* text-gray-500 */
+    margin-bottom: 0.5rem;
+}
+
+.empty-description {
+  color: var(--secondary-font-color); /* text-gray-400 */
+}
+
+/* Notifications List */
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Notification Item */
+.notification-item {
+    border-radius: 0.5rem;
+    padding: 1rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.2s;
+}
+
+.notification-item:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.notification-item.read {
+    opacity: 0.6;
+}
+
+/* Priority Colors */
+.priority-high {
+    border-left: 4px solid var(--system-red-border); /* border-l-red-500 */
+    background-color: var(--system-red-bg); /* bg-red-50 */
+}
+
+.priority-medium {
+    border-left: 4px solid var(--system-orange-border); /* border-l-yellow-500 */
+    background-color: var(--system-orange-bg); /* bg-yellow-50 */
+}
+
+.priority-low {
+    border-left: 4px solid var(--system-blue-border); /* border-l-blue-500 */
+    background-color: var(--system-blue-bg); /* bg-blue-50 */
+}
+
+.notification-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.notification-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.notification-icon-container {
+    flex-shrink: 0;
+    margin-top: 0.25rem;
+}
+
+.notification-icon {
+    width: 2rem;
+    height: 2rem;
+}
+
+.icon-high-priority {
+    color: #ef4444; /* text-red-500 */
+}
+
+.icon-medium-priority {
+    color: #eab308; /* text-yellow-500 */
+}
+
+.icon-low-priority {
+    color: #3b82f6; /* text-blue-500 */
+}
+
+.notification-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.notification-type {
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.type-warning {
+    color: #dc2626; /* text-red-600 */
+}
+
+.type-reminder {
+    color: #2563eb; /* text-blue-600 */
+}
+
+.type-info {
+    color: var(--secondary-font-color); /* text-gray-600 */
+}
+
+.meta-separator {
+    font-size: 0.75rem;
+    color: var(--secondary-font-color); /* text-gray-400 */
+}
+
+.notification-date {
+    font-size: 0.75rem;
+    color: var(--secondary-font-color); /* text-gray-500 */
+}
+
+.notification-title {
+    font-weight: 500;
+    color: var(--primary-font-color); /* text-gray-900 */
+    margin-bottom: 0.5rem;
+}
+
+.notification-message {
+    color: var(--primary-font-color); /* text-gray-700 */
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+.action-link {
+    margin-top: 0.75rem;
+    color: #2563eb; /* text-blue-600 */
+    font-size: 0.875rem;
+    font-weight: 500;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.action-link:hover {
+    color: #61616167; /* hover:text-blue-800 */
+}
+
+/* Notification Actions */
+.notification-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 1rem;
+}
+
+.action-btn {
+    padding: 0.25rem;
+    color: var(--secondary-font-color); /* text-gray-400 */
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.action-btn.mark-read:hover {
+    color: #16a34a; /* hover:text-green-600 */
+}
+
+.action-btn.delete:hover {
+    color: #dc2626; /* hover:text-red-600 */
+}
+
+.action-icon {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Footer Stats */
+.footer-stats {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #f9fafb; /* bg-gray-50 */
+    border-radius: 0.5rem;
+}
+
+.stats-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: var(--secondary-font-color); /* text-gray-600 */
+}
+
+button.action-btn:hover, button.refresh-btn:hover {
+    background-color: transparent !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .notifications-container {
+        padding: 1rem;
+    }
+    
+    .notifications-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .header-right {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .notification-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .notification-actions {
+        margin-left: 0;
+        justify-content: flex-end;
+    }
+    
+    .stats-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+/* Add this to your nav.css file */
+
+.notification-container {
+    position: relative;
+    display: inline-block;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #ff4444;
+    color: white;
+    border-radius: 50%;
+    min-width: 18px;
+    height: 18px;
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+/* If you want a simple red dot instead of showing the count */
+.notification-badge.dot-only {
+    min-width: 12px;
+    height: 12px;
+    font-size: 0;
+    top: -6px;
+    right: -6px;
+}
+
+/* Dark mode support */
+[data-theme="dark"] .notification-badge {
+    border-color: var(--dark-bg-color, #333);
+}
+
+/* Animation for new notifications */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.notification-badge.new {
+    animation: pulse 2s infinite;
+}

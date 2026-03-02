@@ -1,0 +1,241 @@
+[data-theme='dark'] {
+    .user-directory-search-student {
+        border-color: white;
+    }
+
+    .user-directory-search-student svg, .user-directory-search-student input {
+        filter: invert(1);
+    }
+
+    #user-directory-dropdown    
+    {
+        background-color: #686868;
+        color: white;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%23FFF' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    }
+
+    #user-directory-dropdown option {
+        color: black;
+    }
+
+    .student-directory-student-list a {
+        color: white;
+    }
+
+    .student-list-each-student {
+        background-color: #222529;
+    }
+
+    .student-list-each-student svg {
+        filter: invert(1);
+    }
+
+    .student-directory-pagination svg path {
+        stroke: white;
+    }
+    
+    .student-directory-pagination button {
+        color: rgba(255, 255, 255, 0.8);
+    }
+}
+
+/* ================================================== Search, Dropdown, Filter ================================================== */
+
+div#student-directory-header {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.student-directory-header-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.user-directory-search-student {
+    display: flex;
+    padding: 0 10px;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 1px solid #000;
+    height: 40px;
+    /* cursor: pointer; */
+}
+
+.user-directory-search-student input {
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.header-right-section {
+    display: flex;
+    column-gap: 15px;
+}
+
+#user-directory-dropdown {
+    appearance: none;
+    border: none;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #d5d5d5;    
+    padding: 0 40px; 
+    color: #2f2f2f;     
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    background-size: 15px;
+    outline: none;
+    box-shadow: none;
+}
+
+#user-directory-dropdown option {
+    background-color: white;
+}
+
+.student-directory-overall-performance {
+    display: flex;
+    height: 40px;
+    padding: 15px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: #3981BB;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/* ================================================== Student List ================================================== */
+.student-directory-student-list a {
+    text-decoration: none;
+    color: #000;
+    width: 100%;
+}
+
+.student-directory-student-list {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 20px;
+    align-self: stretch;
+}
+
+.student-list-each-student {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.student-list-default-profile {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.student-name-intake {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1 0 0;
+}
+
+.name-tag {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.student-directory-student-list-at-risk-tag {
+    background-color: #CA0303;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    height: 20px;
+    padding: 3px 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.student-directory-student-list-special-case-tag {
+    background-color: #FFAA0D;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    height: 20px;
+    padding: 3px 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+/* ================================================== Pagination ================================================== */
+.student-directory-pagination-container {
+    display: flex;
+    justify-content: center;
+    align-self: stretch;
+}
+
+.student-directory-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: fit-content;
+}
+
+.student-directory-pagination svg {
+    background-color: #B4D3FF;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.student-directory-pagination button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.student-directory-pagination button:hover:not(.active) {
+    background-color: #b4d3ff9b;
+    transition: background-color, 0.3s ease;
+}
+
+.student-directory-pagination button.active {
+    background-color: #90BEFF;
+    font-weight: bold;
+}
+
+.prev-button, .next-button {
+    background-color: #B4D3FF;
+}
+
+.prev-button:hover, .next-button:hover {
+    background-color: #90BEFF;
+    transition: background-color, 0.3s ease;
+}
+

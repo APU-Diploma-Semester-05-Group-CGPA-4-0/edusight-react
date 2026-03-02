@@ -1,0 +1,279 @@
+[data-theme='dark'] {
+    /* #department-student-performance-header-filter1, 
+    #department-student-performance-header-filter2    
+    {
+        background-color: #686868;
+        color: white;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="17" height="10" viewBox="0 0 9 6" fill="none"><path d="M0.5 1L4.5 5L8.5 1" stroke="%23FFF" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    }
+
+    #department-student-performance-header-filter1 option, 
+    #department-student-performance-header-filter2 option   
+    {
+        color: black;
+    } */
+
+    .department-student-performance-first-row-right {
+        background-color: #222529;
+    }
+
+    .department-student-performance-top-students, .department-student-performance-top-at-risk, 
+    .department-student-performance-highest-attendance, .department-student-performance-lowest-attendance {
+        background-color: #222529;
+    }
+
+    .department-student-performance-top-student-data, .department-student-performance-top-at-risk-data,
+    .department-student-performance-highest-attendance-data, .department-student-performance-lowest-attendance-data {
+        border-color: #686868;
+    }
+
+    .department-student-performance-third-row-left-upper,
+    .department-student-performance-third-row-right-upper, 
+    .department-student-performance-third-row-right-lower {
+        background-color: #222529;
+    }
+}
+
+/* ================================================== Header Section ================================================== */
+.department-student-performance-header {
+    display: flex;
+    /* height: 155px; */
+    padding-bottom: 20px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-shrink: 0;
+    border-bottom: 1px solid #d1d1d1;
+}
+
+.department-student-performance-header-upper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: 50px;
+}
+
+.department-student-performance-header-title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 80%;
+}
+
+.department-student-performance-header-export {
+    display: flex;
+    height: 40px;
+    width: 50px;
+    padding: 15px 45px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    background-color: #3981bb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.department-student-performance-header-export:hover {
+    background-color: var(--button-hover-bg-color);
+}
+
+/* .department-student-performance-header-lower {
+    display: flex;
+    height: 62px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+    align-self: stretch;
+} */
+
+/* #department-student-performance-header-filter1, #department-student-performance-header-filter2 {
+    appearance: none;
+    border: none;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #d5d5d5;    
+    padding: 0 40px;
+    padding-right: 60px;    
+    cursor: pointer;
+    font-size: 16px;
+    color: #2f2f2f;  
+    font-weight: bold;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="17" height="10" viewBox="0 0 17 10" fill="none"><path d="M1 1.25L8.5 8.75L16 1.25" stroke="%232F2F2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    outline: none;
+    box-shadow: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+} */
+
+/* #department-student-performance-header-filter1 option, #department-student-performance-header-filter2 option {
+    background-color: white;
+} */
+/* ================================================== First Section ================================================== */
+.department-student-performance-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.department-student-performance-content-first-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    gap: 35px;
+}
+
+.department-student-performance-first-row-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.department-student-performance-total-student-container, .department-student-performance-total-at-risk-container, 
+.department-student-performance-total-special-case-container {
+    display: flex;
+    height: 100px;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 5px;
+    gap: 50px;
+}
+
+.department-student-performance-total-student, .department-student-performance-at-risk, 
+.department-student-performance-special-case {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.department-student-performance-first-row-right {
+    display: flex;
+    /* width: 750px; */
+    flex: 1;
+    height: 364px;
+    padding: 20px 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    border-radius: 5px;
+    background-color: white;
+}
+/* ================================================== Second Section ================================================== */
+.department-student-performance-content-second-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+    align-self: stretch;
+}
+
+.department-student-performance-second-row-upper, .department-student-performance-second-row-lower {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: 35px;
+}
+
+.department-student-performance-top-students, .department-student-performance-top-at-risk, 
+.department-student-performance-highest-attendance, .department-student-performance-lowest-attendance {
+    display: flex;
+    width: 50%;
+    height: 100%;
+    min-height: 245px;
+    padding: 20px 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.department-student-performance-top-student-data, .department-student-performance-top-at-risk-data,
+.department-student-performance-highest-attendance-data, .department-student-performance-lowest-attendance-data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    padding-bottom: 10px;
+    border-bottom: 0.5px solid #e8e8e8;
+    font-size: 14px;
+}
+/* ================================================== Third Section ================================================== */
+.department-student-performance-content-third-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    align-self: stretch;
+}
+
+.department-student-performance-third-row-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* flex: 1 0 0; */
+    align-self: stretch;
+    gap: 35px;
+    width: 60%;
+}
+
+.department-student-performance-third-row-left-upper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 5px;
+    background-color: white;
+    padding: 20px 30px;
+    gap: 25px;
+}
+
+.department-student-performance-third-row-left-lower {
+    display: flex;
+    /* height: 30%; */
+    padding: 10px 30px;
+    justify-content: space-between;
+    width: 100%;
+    border: 0.5px solid #26B667;
+    border-radius: 5px;
+    background-color: #E4F9EE;
+}
+
+.department-student-performance-third-row-right {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 35px;
+    width: 40%;
+}
+
+.department-student-performance-third-row-right-upper, .department-student-performance-third-row-right-lower {
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    height: 50%;
+    border-radius: 5px;
+    background-color: white;
+    flex-grow: 1;
+}
+

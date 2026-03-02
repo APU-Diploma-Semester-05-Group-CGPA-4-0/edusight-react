@@ -1,0 +1,25 @@
+div.user-directory-main-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+    
+}
+
+div.user-directory-container {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+}
+
+main.user-directory-main-content {
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+    gap: 30px;
+}
+
+.student-profile-default-profile, .lecturer-profile-default-profile {
+    width: 100px;
+    height: 100px;
+}
+

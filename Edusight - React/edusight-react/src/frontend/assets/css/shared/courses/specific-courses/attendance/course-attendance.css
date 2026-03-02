@@ -1,0 +1,241 @@
+:root {
+    /* Font */
+    --course-attendance-class-item-action-font-color:#686868;
+    --course-attendance-class-item-status-font-color: #FFF;
+    /* Color */
+    --course-attendance-header-section-bottom-border-color: #D1D1D1;
+    --course-attendance-search-icon-color: #000000;
+    --course-attendance-search-border-color: #000;
+    --course-class-attendance-class-item-background-color: #FFF;
+    --course-class-attendance-class-item-details-right-arrow-color: #000;
+    --course-attendance-class-item-status-ended-background-color: #BD2020;
+    --course-attendance-class-item-status-started-background-color: #1AA721;
+    --course-attendance-class-item-status-pending-background-color: #EB740C;
+    --course-attendance-class-item-action-icon-color: #686868;
+}
+
+[data-theme='dark'] {
+    /* Font */
+    --course-attendance-class-item-action-font-color: #FFFFFF9E;
+    /* Color */
+    --course-attendance-search-icon-color: #FFFFFF;
+    --course-attendance-search-border-color: #FFFFFF;
+    --course-class-attendance-class-item-background-color: #222529;
+    --course-class-attendance-class-item-details-right-arrow-color: #FFF;
+    --course-attendance-class-item-action-icon-color: #FFFFFF9E;
+}
+
+.course-attendance-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    flex-shrink: 0;
+}
+
+.course-attendance-header-section {
+    display: flex;
+    padding-bottom: 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-bottom: 1px solid var(--course-attendance-header-section-bottom-border-color);
+}
+
+.course-attendance-header {
+    align-self: stretch;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+}
+
+/* Search */
+.course-attendance-search-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-attendance-search-container {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    gap: 30px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    border: 1px solid var(--course-attendance-search-border-color);
+
+}
+
+
+.course-attendance-search-input {
+    background: transparent;
+    outline: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: var(--primary-font-color);
+}
+
+.course-attendance-search-input:focus {
+    outline: none;
+}
+
+.course-attendance-search-icon {
+    width: 30px;
+    height: 30px;
+    aspect-ratio: 1/1;
+    fill: var(--course-attendance-search-icon-color);
+}
+
+/* Attendance Class List */
+.course-attendance-class-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.course-attendance-class-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+}
+
+.course-attendance-class-item {
+    display: flex;
+    padding: 15px 25px;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--course-class-attendance-class-item-background-color);
+}
+
+.course-attendance-class-item-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.course-attendance-class-item-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.course-attendance-class-item-details-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.course-attendance-class-item-details-week {
+    text-align: right;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+}
+
+.course-attendance-class-item-details-week-title {
+    text-align: right;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+}
+
+.course-attendance-class-item-details-right-arrow {
+    width: 16px;
+    height: 9px;
+    aspect-ratio: 16/9;
+    stroke-width: 1.333px;
+    stroke: var(--course-class-attendance-class-item-details-right-arrow-color);
+}
+
+.course-attendance-class-item-details-datetime {
+    text-align: right;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1.3px;
+}
+
+.course-attendance-class-item-status {
+    display: flex;
+    padding: 3px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    color: var(--course-attendance-class-item-status-font-color);
+    text-align: right;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1.3px;
+}
+
+.course-attendance-class-item-status.Ended {
+    background: var(--course-attendance-class-item-status-ended-background-color);
+}
+
+.course-attendance-class-item-status.Started {
+    background: var(--course-attendance-class-item-status-started-background-color);
+}
+
+.course-attendance-class-item-status.Pending {
+    background: var(--course-attendance-class-item-status-pending-background-color);
+}
+
+
+/* Attendance Action */
+.course-attendance-class-item-action {
+    display: flex;
+    height: 40px;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1 0 0;
+    text-decoration: none;
+    color: var(--primary-font-color);
+}
+
+.course-attendance-class-item-action-container {
+    display: flex;
+    padding: 0px 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.course-attendance-class-item-action-icon {
+    fill: var(--course-attendance-class-item-action-icon-color);
+    width: 20.625px;
+    height: 26.25px;
+}
+
+.course-attendance-class-item-action-name {
+    color: var(--course-attendance-class-item-action-font-color);
+    text-align: center;
+    font-size: 7px;
+    font-weight: 400;
+}
+
+.course-attendance-class-item-action {
+    opacity: 0;
+    transition: 0.5s ease;
+    background: none;
+}
+
+.course-attendance-class-item:hover .course-attendance-class-item-action {
+    opacity: 1;
+    background: none;
+}

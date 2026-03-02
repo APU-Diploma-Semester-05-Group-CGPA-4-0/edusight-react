@@ -1,0 +1,358 @@
+[data-theme="dark"] {
+    .card-icon {
+        fill: #ffffff;
+        stroke: #ffffff;
+    }
+
+    .user-welcome-text {
+        color: #f0f0f0;
+    }
+
+    .student-id {
+        color: #fff;
+    }
+
+    .dashboard-main-content {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+
+    .sidebar {
+        background-color: #2a2a2a;
+        box-shadow: none;
+    }
+
+    .user-role {
+        color: #aaa;
+    }
+
+    .tag.risk {
+        background-color: #e57373;
+    }
+
+    .tag.case {
+        background-color: #ffb74d;
+    }
+
+    .sidebar-divider {
+        background-color: #2a2a2a;
+    }
+
+    .calendar-table th,
+    .calendar-table td {
+        border-color: #444;
+        color: #ddd;
+    }
+
+    .calendar-table .active-day {
+        background-color: #1976d2;
+        color: white;
+    }
+
+    .card {
+        background-color: #2a2a2a;
+        color: #e0e0e0;
+        box-shadow: none;
+    }
+
+    .card-footer {
+        background-color: #263238;
+    }
+
+    .card:hover {
+        background-color: #2c2c2c;
+        transform: translateY(-4px);
+        box-shadow: 0 8px 16px rgba(255, 255, 255, 0.1);
+    }
+
+    .arrow-icon {
+        stroke: #ffffff;
+    }
+
+    .weekly-progress .progress-item {
+        background-color: #2a2a2a;
+        box-shadow: none;
+    }
+
+    .weekly-progress .bar-bg {
+        background-color: #333;
+    }
+
+    .progress-item.studied .progress-icon-box {
+        background-color: #81c784;
+        color: #000;
+    }
+
+    .progress-item.pending .progress-icon-box {
+        background-color: #fff176;
+        color: #000;
+    }
+
+    .progress-item.completed .progress-icon-box {
+        background-color: #b39ddb;
+        color: #000;
+    }
+
+    .progress-item.studied .bar-fill {
+        background-color: #81c784;
+    }
+
+    .progress-item.pending .bar-fill {
+        background-color: #fff176;
+    }
+
+    .progress-item.completed .bar-fill {
+        background-color: #b39ddb;
+    }
+}
+
+
+.student-main {
+    font-family: "Century Gothic", sans-serif;
+    width: 100%;
+    margin-top: 10px;
+    padding: 20px;
+    overflow: hidden;
+    color: #333;
+}
+
+.dashboard-body {
+    display: flex;
+    gap: 24px;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.user-welcome-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.student-id {
+    font-size: 1.0rem;
+    font-weight: lighter;
+    color: #222;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+    margin-bottom: 12px;
+}
+
+
+.user-info {
+    text-align: center;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.tags {
+    margin-top: 10px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin: 4px;
+}
+
+.tag.risk {
+    background-color: #ff4c4c;
+    color: #fff;
+}
+
+.tag.case {
+    background-color: #ffa726;
+    color: #fff;
+}
+
+.sidebar-divider {
+    border: none;
+    height: 1.5px;
+    background-color: #e0e0e0;
+    margin: 20px 0;
+}
+
+.calendar {
+    margin-top: 24px;
+}
+
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.calendar-table th,
+.calendar-table td {
+    padding: 6px;
+    border: 1px solid #ddd;
+}
+
+.calendar-table .active-day {
+    background-color: #b3d7ff;
+    font-weight: bold;
+}
+
+.quick-access {
+    margin-bottom: 32px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    height: 180px;
+}
+
+.card-icon {
+    margin: 20px auto 0;
+}
+
+.card-title {
+    text-align: center;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.card-footer {
+    display: flex;
+    background-color: #e6f3ff;
+    justify-content: center;
+    padding: 10px;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    background-color: #f0f8ff;
+}
+
+.arrow-icon {
+    width: 28px;
+    height: 28px;
+    stroke: #000000;
+}
+
+.weekly-progress .progress-item {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.weekly-progress .progress-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.weekly-progress .progress-icon-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #000000;
+}
+
+.weekly-progress .progress-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.weekly-progress .progress-text strong {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.weekly-progress .progress-text span {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.weekly-progress .bar-bg {
+    height: 10px;
+    width: 100%;
+    background-color: #eee;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-item.studied .progress-icon-box {
+    background-color: #a5d6a7;
+}
+
+.progress-item.pending .progress-icon-box {
+    background-color: #ffeb99;
+    color: #444;
+}
+
+.progress-item.completed .progress-icon-box {
+    background-color: #d1c4e9;
+}
+
+.progress-item.studied .bar-fill {
+    width: 40%;
+    background-color: #a5d6a7;
+    height: 100%;
+}
+
+.progress-item.pending .bar-fill {
+    width: 60%;
+    background-color: #ffeb99;
+    height: 100%;
+}
+
+.progress-item.completed .bar-fill {
+    width: 80%;
+    background-color: #d1c4e9;
+    height: 100%;
+}
+
+
+.help-icon circle {
+    fill: #000000;
+    transition: fill 0.3s;
+}
+
+a.card {
+    text-decoration: none;
+    color: var(--primary-font-color);
+}

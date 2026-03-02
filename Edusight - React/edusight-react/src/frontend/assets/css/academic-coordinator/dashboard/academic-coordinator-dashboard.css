@@ -1,0 +1,317 @@
+[data-theme='dark'] {
+    div.box {
+        background-color: #222529;
+    }
+
+    #top-performing-course-dropdown, 
+    #bottom-performing-course-dropdown,
+    #grade-distribution-dropdown, 
+    #ongoing-course-dropdown    
+    {
+        background-color: #686868;
+        color: white;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="9" height="6" viewBox="0 0 9 6" fill="none"><path d="M0.5 1L4.5 5L8.5 1" stroke="%23FFF" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    }
+
+    #attendance-trend-dropdown {
+        background-color: #686868;
+        color: white;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%23FFF' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    }
+
+    #top-performing-course-dropdown option, 
+    #bottom-performing-course-dropdown option,
+    #grade-distribution-dropdown option, 
+    #ongoing-course-dropdown option,
+    #attendance-trend-dropdown option {
+        color: black;
+    }
+
+    .non-compliant-course-intake {
+        color: rgba(255, 255, 255, 0.5);
+    }    
+}
+
+div.dashboard-main-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+    row-gap: 38px;
+}
+
+.coordinator-welcome-content img {
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+div#dashboard-first-row, div#dashboard-second-row, div#dashboard-attendance-trend, div#dashboard-forth-row {
+    display: flex;
+    justify-content: space-between;
+    /* width: 1416px; */
+    column-gap: 40px;
+}
+
+div.box {
+    border-radius: 5px;
+    background-color: white;
+}
+/* ================================================== Dashboard First Row ================================================== */
+div.welcome-coordinator {
+    display: flex;
+    width: 449px;
+    height: 240px;
+    padding: 37px 13px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.coordinator-welcome-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.coordinator-welcome-statement {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+div.small-box {
+    display: flex;
+    flex: 1;
+    height: 240px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-students-upper-part, .total-lecturers-upper-part, .average-attendance-upper-part {
+    display: flex;
+    width: 146px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    flex: 1 0 0;
+    text-align: center;
+}
+
+.total-students-lower-part, .total-lecturers-lower-part, .average-attendance-lower-part {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 46px;
+    padding: 13px;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 0px 0px 5px 5px;
+}
+
+.total-student-progress-bar, .total-lecturer-progress-bar, .average-attendance-progress-bar {
+    /* width: 120px; */
+    height: 4px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-radius: 0px 5px 5px 5px;
+}
+/* ================================================== Dashboard Second Row ================================================== */
+.top-performing-course, .bottom-performing-course, .non-compliant-course {
+    flex: 1;
+    width: 406.65px;
+    min-height: 263px;
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.performing-course-content, .non-compliant-course-content {
+    display: flex;
+    flex-direction: column;
+    /* flex: 1; */
+    align-self: stretch;
+}
+
+.coordinator-dashboard-top-performing-course, .coordinator-dashboard-bottom-performing-course {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    padding: 10px 0;
+    border-bottom: 0.5px solid #e8e8e8;
+    font-size: 13px;
+    gap: 15px;
+}
+
+.top-performing-course-header, .bottom-performing-course-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+#top-performing-course-dropdown, #bottom-performing-course-dropdown {
+    appearance: none;
+    border: none;
+    width: 100px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #d5d5d5;    
+    padding: 0 16px;    
+    cursor: pointer;
+    font-size: 10px;
+    color: #2f2f2f;  
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    outline: none;
+    box-shadow: none;
+}
+
+#top-performing-course-dropdown option, #bottom-performing-course-dropdown option {
+    background-color: white;
+}
+
+.coordinator-dashboard-non-compliant-course {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    padding: 10px 0;
+    border-bottom: 0.5px solid #e8e8e8;
+    gap: 15px;
+}
+
+.non-compliant-course-name {
+    font-size: 13px;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.non-compliant-course-intake {
+    font-size: 10px;
+    color: #686868;
+}
+
+.all-compliant-message {
+    text-align: center;
+    font-style: italic;
+    color: #686868;
+    padding-top: 80px;
+}
+/* ================================================== Dashboard Third Row ================================================== */
+#dashboard-attendance-trend {
+    display: flex;
+    flex-direction: column;
+    max-height: 465px;
+    padding: 32px 55px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.dashboard-attendance-trend-header, .coordinator-dashboard-grade-distribution-header, .coordinator-dashboard-ongoing-course-header {
+    display: flex;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 100%;
+}
+
+#attendance-trend-dropdown {
+    appearance: none;
+    border: none;
+    width: 190px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #d5d5d5;    
+    padding: 0 40px;    
+    cursor: pointer;
+    color: #2f2f2f;  
+    font-size: 15px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 40px center;
+    outline: none;
+    box-shadow: none;
+}
+
+#attendance-trend-dropdown option {
+    background-color: white;
+}
+/* ================================================== Dashboard Forth Row ================================================== */
+.left-section, .right-section {
+    display: flex;
+    flex-direction: column;
+    height: 513px;
+    gap: 40px;
+}
+
+.grade-distribution {
+    display: flex;
+    padding: 20px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    width: 520px;
+    height: 305px;
+}
+
+#grade-distribution-dropdown, #ongoing-course-dropdown {
+    appearance: none;
+    border: none;
+    width: 100px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #d5d5d5;    
+    padding: 0 16px;    
+    cursor: pointer;
+    color: #2f2f2f;    
+    font-size: 10px;
+    font-weight: bold;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='9' height='6' viewBox='0 0 9 6' fill='none'><path d='M0.5 1L4.5 5L8.5 1' stroke='%232F2F2F' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    outline: none;
+    box-shadow: none;
+}
+
+#grade-distribution-dropdown option, #ongoing-course-dropdown option {
+    background-color: white;
+}
+
+.average-grade {
+    height: 170px;
+    width: 520px;
+    display: flex;
+    padding: 20px 30px;
+    justify-content: space-between;
+    background-color: var(--system-green-bg);
+    border: solid 0.5px var(--system-green-border);
+    border-radius: 5px;
+    flex-direction: column;
+}
+
+.right-section {
+    display: flex;
+    width: 857px;
+    padding: 25px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}

@@ -1,0 +1,357 @@
+:root {
+    --grey-font-color: #686868;
+    --attendance-bg-color:#fff;
+    --list-bg-color:#D5D5D5;
+    --list-icon-color:#2F2F2F;
+    --student-attendance-header-font-color: #FFF;
+    --student-attendance-action-font-color: #FFF;
+    --student-attendance-action-cancel-font-color: #686868;
+    --student-attendance-button-font-color: #000;
+    --student-attendance-header-bg-color: #686868;
+    --student-attendance-border-color: #2F2F2F;
+    --student-attendance-data-bg-color: #FFF;
+}
+
+[data-theme="dark"] {
+    --grey-font-color: rgba(255, 255, 255, 0.8);
+    --attendance-bg-color:#222529;
+    --list-bg-color:#686868;
+    --list-icon-color:rgba(255, 255, 255, 0.8);
+    --student-attendance-button-font-color: #FFF;
+    --student-attendance-border-color: #FFFFFF9E;
+    --student-attendance-data-bg-color: #222529;
+}
+
+div.student-attendance-main-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+p.student-attendance {
+    color: var(--primary-font-color);
+    font-family: "Century Gothic";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 3.2px;
+}
+
+div.student-attendance-chart-content{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+div.weekly-chart-attendance{
+    display: flex;
+    width: 653px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--attendance-bg-color);
+    width: 100%;
+}
+
+div.monthly-chart-attendance{
+    display: flex;
+    width: 653px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 5px;
+    background: var(--attendance-bg-color);
+}
+
+div.list{
+    display: flex;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 5px;
+    background: var(--list-bg-color);
+}
+
+div.attendance-breakdown-container h2 {
+    text-align: center;
+    color: var(--primary-font-color);
+    margin-bottom: 25px;
+}
+
+div.pie-chart{
+
+}
+
+div.pie-detail{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 19px;
+    color: var(--primary-font-color);
+    font-family: "Century Gothic";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 2.1px;
+}
+
+p.chart-title{
+    color: var(--primary-font-color);
+    text-align: center;
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2.4px;
+}
+
+div.attentance-bar-chart{
+
+}
+
+.attendance-statistics-subject-name{
+    flex: 1 0 0;
+}
+
+p.attendance-statistics-subject-percentage{
+    font-style: italic;
+}
+
+div.attendance-statistics{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+    align-self: stretch;
+}
+
+div.attendance-statistics-subject-topic{
+    display: flex;
+    align-items: flex-start;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    align-self: stretch;
+    border-radius: 10px;
+    border: 1px solid #BDC2C6;
+    background: var(--attendance-bg-color);
+    color: var(--primary-font-color);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+div.attendance-statistics-subject-topic-table{
+    flex-direction: column;
+    display: flex;
+    align-items: flex-start;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    align-self: stretch;
+    border-radius: 10px;
+    /* border: 1px solid #BDC2C6; */
+    background: var(--attendance-bg-color);
+    color: var(--primary-font-color);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+div.attendance-statistic-subject{
+    flex: 1 0 0;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+/* Table */
+
+div.attendance-table{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.student-attendance-table{
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.student-attendance-header, .student-attendance-info {
+    height: 40px;
+    padding: 10px;
+    border: 2px solid var(--student-attendance-border-color);
+    word-wrap: break-word;
+}
+
+.student-attendance-header {
+    background-color: var(--student-attendance-header-bg-color);
+    color: var(--student-attendance-header-font-color);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-align: center;
+}
+
+.student-attendance-info {
+    background-color: var(--student-attendance-data-bg-color);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1.6px;
+}
+
+.student-attendance-info.present {
+    background: var(--system-green-bg);
+    color: var(--system-green-font-color);
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.student-attendance-info.late {
+    background: var(--system-orange-bg);
+    color: var(--system-orange-font-color);
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.6px;
+}
+
+.student-attendance-info.absent {
+    background: var(--system-red-bg);
+    color: var(--system-red-font-color);
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.6px;
+}
+
+#student-attendance-topic-info {
+    text-align: left;
+}
+
+.student-attendance-attendance {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+svg.list-icon{
+    fill:none;
+    stroke: var(--list-icon-color);
+}
+
+svg.pie-detail-present{
+    fill: #E2F2F2;
+    stroke-width: 0.5px;
+    stroke: #8FCDCE;
+}
+
+svg.pie-detail-late{
+    fill: #FCEDDD;
+    stroke-width: 0.5px;
+    stroke: #F3AF69;
+}
+
+svg.pie-detail-absent{
+    fill: #FBE9E9;
+    stroke-width: 0.5px;
+    stroke: #E97370;
+}
+
+div.attendance-statistics-subject {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 20px;
+    width: 100%;
+}
+
+div.summary-statistics {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 8px;
+    gap: 30px;
+}
+
+div.overall-attendance-summary {
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 30px;
+    background: var(--assessment-grades-description-background-color);
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+div.overall-attendance-summary div {
+    display: flex;
+    gap: 80px;
+}
+
+div.overall-attendance-summary div div {
+    flex-direction: column;
+    gap: 10px;
+    color: var(--secondary-font-color);
+}
+
+div.overall-attendance-summary div div h4 {
+    color: var(--primary-font-color);
+}
+
+div.overall-attendance-stats {
+    font-size: 14px;
+    color: var(--secondary-font-color);
+    margin-top: 5px;
+}
+
+div.attendance-participation-rates {
+    font-size: 12px;
+    color: var(--attendance-list-attendance-overview-details-icon-color);
+    margin-top: 2px;
+    display: flex;
+    gap: 10px;
+}

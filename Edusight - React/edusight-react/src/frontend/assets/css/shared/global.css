@@ -1,0 +1,474 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+@import url('https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+:root {
+    /* Variables */
+    --top-tab-font-size: 15px;
+    --side-tab-font-size: 16px;
+    --page-tab-font-size: 20px;
+
+    --main-heading-font-size: 32px;
+    --content-font-size: 16px;
+
+    --timeline-font-size: 16px;
+
+    --main-content-top-bottom-padding: 50px;
+
+    --main-content-left-right-padding: 60px;
+
+    /* Color */
+    --main-content-bg-color: #EBEDF6;
+    --button-bg-color: #DBDBDB;
+    --button-hover-bg-color: #9cc2e1;
+
+    --pop-up-window-bg-color: #FFFFFF;
+
+    /* System-generated message color */
+    --system-blue-bg: #DDECFA;
+    --system-blue-border: #80B7EB;
+    --system-blue-font-color: #5983E0;
+
+    --system-red-bg: #FBE2E6;
+    --system-red-border: #ED7087;
+    --system-red-font-color: #E61616;
+
+    --system-green-bg: #E2F2F2;
+    --system-green-border: #2cca04;
+    --system-green-font-color: #2cca04;
+
+    --system-orange-bg: #FCEDDD;
+    --system-orange-border: #F3AF69;
+    --system-orange-font-color: #FFA600;
+
+    /* Overlay Color */
+    --overlay-bg-color: rgba(91, 91, 91, 0.30);
+
+    /* Font */
+    --primary-font-color: #000;
+    --secondary-font-color: #686868;
+}
+
+[data-theme='dark'] {
+    --main-content-bg-color: #191919;
+
+    /* Color */
+    --button-bg-color: #4A535A;
+    --button-hover-bg-color: #008DFF;
+
+    --pop-up-window-bg-color: #323232;
+
+    /* System-generated message color */
+    --system-blue-bg: rgba(22, 114, 200, 0.70);
+    --system-blue-border: #0D8AFF;
+    --system-blue-font-color: #D7E3FF;
+
+    --system-red-bg: rgba(237, 39, 71, 0.50);
+    --system-red-border: #cd1537;
+    --system-red-font-color: #ff002f;
+
+    --system-green-bg: rgba(0, 234, 31, 0.30);
+    --system-green-border: #44C200;
+    --system-green-font-color: #2ec808;
+
+    --system-orange-bg: rgba(255, 132, 0, 0.4);
+    --system-orange-border: #F3AF69;
+    --system-orange-font-color: #ff8400;
+
+    /* Overlay Color */
+    --overlay-bg-color: rgba(0, 0, 0, 0.30);
+
+    /* Font */
+    --primary-font-color: #FFF;
+    --secondary-font-color: #adadad;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Century Gothic";
+}
+
+html, body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* div.page-layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    background: var(--main-content-bg-color);
+}
+
+div.content-wrapper {
+    display: flex;
+    flex: 1;
+} */
+
+div#root {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    /* padding: 50px 60px; */
+    flex-direction: column;
+    gap: 40px;
+    flex-shrink: 0;
+    background: var(--main-content-bg-color);
+    overflow-y: auto;
+    overflow-x: hidden;
+    color: var(--primary-font-color);
+}
+
+div#overlay {
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--overlay-bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+form.form {
+    display: flex;
+    width: 478px;
+    padding: 30px 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 37px;
+    border-radius: 5px;
+    background: var(--pop-up-window-bg-color);
+}
+
+form.form p {
+    align-self: stretch;
+    color: var(--primary-font-color);
+    text-align: center;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2px;
+}
+
+form.form div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    align-self: stretch;
+}
+
+form.form div div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+    cursor: pointer;
+}
+
+form.form div div label {
+    align-self: stretch;
+    color: var(--primary-font-color);
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 1.6px;
+}
+
+form.form div div input, form.form div div select, form.form div div textarea {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 3px;
+    border: 1px solid var(--primary-font-color);
+    background: transparent;
+    color: var(--primary-font-color);
+    cursor: pointer;
+}
+
+form.form div div select option {
+    color: #000;
+    background: #FFF;
+}
+
+form.form div.button {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    align-self: stretch;
+    flex-direction: row;
+    color: var(--primary-font-color);
+}
+
+button {
+    display: flex;
+    padding: 8px 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+    border-radius: 5px;
+    background: var(--button-bg-color);
+    outline: none;
+    border: none;
+    color: var(--primary-font-color);
+}
+
+button:hover {
+    background: var(--button-hover-bg-color);
+    cursor: pointer;
+}
+
+/* File Upload Css */
+.file-upload-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.drop-zone {
+    border: 1px dashed var(--primary-font-color);
+    background: transparent;
+    border-radius: 5px;
+    padding: 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.drop-zone:hover {
+    background-color: #f3f4f617;
+}
+
+.drop-zone.drag-over {
+    border-color: #60a5fa;
+    background-color: #eff6ff;
+}
+
+.hidden-input {
+    display: none !important;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 16px;
+}
+
+.icon-gray {
+    color: #9ca3af;
+}
+
+.text-green {
+    color: #059669;
+    font-weight: 500;
+}
+
+form.form .file-upload-container svg {
+    color: var(--secondary-font-color) !important;
+}
+
+.text-gray {
+    color: var(--secondary-font-color) !important;
+    font-size: 10px !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    line-height: normal !important;
+    letter-spacing: 1px !important;
+}
+
+.text-small {
+    font-size: 14px;
+}
+
+.file-ready-container {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row !important;
+    width: 100%;
+}
+
+div.files-list-inline {
+    flex-direction: row !important;
+    background: transparent;
+    border: none;
+    gap: 3px;
+    border-radius: 0 !important;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+div.file-item-inline {
+    background-color: #00000030;
+    border-radius: 5px;
+    padding: 10px;
+    max-width: 200px !important;
+    min-width: 150px;;
+    overflow: hidden;
+}
+
+span.file-name-inline {
+    color: var(--secondary-font-color);
+}
+
+.file-info-inline {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    text-align: left;
+    min-width: 0;
+}
+
+.file-name-inline {
+    font-weight: 500;
+    color: #333;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-size-inline {
+    color: #6c757d;
+    font-size: 11px;
+}
+
+.remove-button {
+    color: #ef4444;
+    font-size: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 20px;
+}
+
+.remove-button:hover {
+    color: #dc2626;
+    background: none !important;
+}
+
+.add-more-text {
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.remove-file-button-inline {
+    background: none;
+    border: none;
+    color: #dc3545;
+    cursor: pointer;
+    font-size: 16px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+}
+
+.remove-file-button-inline:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+}
+
+span.required-field {
+    color: #E61616 !important;
+    font-size: 15px;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+div#pop-up-close-button {
+    display: flex;
+    align-items: end;
+}
+
+div#pop-up-close-button svg {
+    fill: var(--primary-font-color) !important;
+    cursor: pointer;
+}
+
+/* .react-datepicker-popper {
+    z-index: 9999 !important;
+}
+
+.react-datepicker {
+    min-width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+} */
+
+/* Loader */
+/* #loader {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#loader.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #ccc;
+    border-top-color: #333;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+} */
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* @media screen and (max-width: 1180px) {
+
+    div#main-content {
+        height: calc(100vh -63px - 63px);
+    }
+}
+
+@media screen and (max-width: 420px){
+    body {
+        font-size: 0.8rem;
+    }
+} */

@@ -1,0 +1,184 @@
+:root {
+    --red-icon-color: #CA0303;
+    --orange-icon-color: #FFAA0D;
+    --blue-icon-color:#3981BB;
+    --grey-font-color: #686868;
+    --help-centre-bg-color:#fff;
+    --help-centre-welcome-part-bg-color:#EEF0FF;
+    --help-centre-faq-part-bg-color:#EBEDF6;
+}
+
+[data-theme="dark"] {
+    --red-icon-color: #CA0303;
+    --orange-icon-color: #FFAA0D;
+    --blue-icon-color:#3981BB;
+    --grey-font-color: rgba(255, 255, 255, 0.8);
+    --help-centre-bg-color:#222529;
+    --help-centre-welcome-part-bg-color:#000;
+    --help-centre-faq-part-bg-color:#191C1F;
+}
+
+div.help-centre-page{
+    display: flex;
+    padding: 0px 60px 0px 60px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    border-radius: 5px;
+    background: var(--help-centre-faq-part-bg-color);
+}
+
+div.help-centre-main-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    display: flex;
+    width: 100%;
+    padding: 60px 60px 60px 60px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+div.help-centre-welcome-part{
+    display: flex;
+    width: 998px;
+    height: 271.514px;
+    padding: 29px 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-shrink: 0;
+    border-radius: 20px;
+    border: 1px solid #BDC2C6;
+    background: var(--help-centre-welcome-part-bg-color);
+}
+
+p.welcome-text-title{
+    height: 40px;
+    flex-shrink: 0;
+    align-self: stretch;
+    color: var(--primary-font-color);
+    text-align: center;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 83.333% */
+}
+
+div.help-centre-welcome-part-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+p.welcome-text-content{
+    width: 515px;
+    color: var(--primary-font-color);
+    text-align: center;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 40px; /* 200% */
+}
+
+img.help-centre-pic-1{
+    width: 140px;
+    height: 135px;
+    aspect-ratio: 28/27;
+}
+
+img.help-centre-pic-2{
+    width: 140px;
+    height: 135px;
+}
+
+div.help-centre-faq-part{
+    display: flex;
+    width: 1440px;
+    padding: 0px 60px 60px 60px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background: var(--help-centre-faq-part-bg-color);
+}
+
+div.faq-part-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+svg.faq-icon{
+    width: 31px;
+    height: 31px;
+    aspect-ratio: 1/1;
+    fill: var(--primary-font-color);
+}
+
+p.faqs-word{
+    color: var(--primary-font-color);
+    text-align: center;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 40px; /* 133.333% */
+}
+
+div.faq-part-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+div.faq-part-content-part{
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+div.faq-part-content-box{
+    display: flex;
+    width: 635px;
+    height: 200px;
+    padding: 15px 24px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+    background: var(--help-centre-bg-color);
+}
+
+p.faq-part-content-question{
+    color: var(--primary-font-color);
+    text-align: center;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 200% */
+}
+
+p.faq-part-content-answer{
+    align-self: stretch;
+    color: var(--primary-font-color);
+    text-align: justify;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: "Century Gothic";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 250% */
+}

@@ -1,0 +1,209 @@
+/* Dark Theme */
+[data-theme="dark"] {
+    .result-select {
+        background-color: #1e1e1e;
+        color: #e0e0e0;
+        border: 1px solid #444;
+        box-shadow: none;
+    }
+
+    .result-select:hover {
+        border-color: #666;
+    }
+
+    .result-select:focus {
+        border-color: #64b5f6;
+        box-shadow: 0 0 0 2px rgba(100, 181, 246, 0.3);
+    }
+
+    .chart-container {
+        background-color: #2a2a2a;
+        box-shadow: 0 4px 12px rgba(255, 255, 255, 0.03);
+        border: 1px solid #444;
+    }
+
+    .student-results-main-content {
+        background-color: #121212;
+        color: #f1f1f1;
+    }
+
+    .results-table th {
+        background-color: #1e1e1e;
+        color: #ffffff;
+    }
+
+    .results-table td {
+        border-color: #444;
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+    }
+
+    .chart-section select:focus {
+        background-color: #1a1a1a;
+        border-color: #4a90e2;
+        color: #fff;
+    }
+
+    .subject-detail {
+        background-color: #1a1a1a;
+        color: #eee;
+        border: 1px solid #444;
+        box-shadow: none;
+    }
+
+    .subject-detail summary::after {
+        color: #aaa;
+    }
+}
+
+
+div.student-results-main-content {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    font-family: "Century Gothic", sans-serif;
+    padding: var(--main-content-top-bottom-padding) var(--main-content-left-right-padding);
+}
+
+.chart-container {
+    width: 60%;
+    height: 300px;
+    margin: 20px auto;
+}
+
+.results-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-size: 1rem;
+}
+
+.results-table th,
+.results-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.results-table th {
+    background-color: #f2f2f2;
+}
+
+
+.chart-section select:hover {
+    border-color: #7db7f5;
+    cursor: pointer;
+}
+
+.chart-section select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    background-color: #fff;
+}
+
+.details-container {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.subject-detail {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px 14px;
+    background-color: #fdfdfd;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease;
+}
+
+.subject-detail {
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    overflow: hidden;
+}
+
+.subject-detail p {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.subject-detail summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 12px 16px;
+    font-weight: 500;
+    font-size: 15px;
+    position: relative;
+}
+
+.subject-detail summary::after {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><path fill="%23777" d="M4 2 L10 7 L4 12 Z"/></svg>') no-repeat center;
+    background-size: contain;
+    transition: transform 0.2s ease;
+}
+
+.subject-detail[open] summary::after {
+    transform: rotate(90deg);
+}
+
+.chart-container {
+    width: 60%;
+    height: 300px;
+    margin: 20px auto;
+    padding: 16px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.result-select {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #333;
+    transition: all 0.2s ease;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    outline: none;
+}
+
+.result-select:hover {
+    border-color: #888;
+}
+
+.result-select:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+.detail-type-selector {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.student-results-main-content h2 {
+    color: var(--primary-font-color);
+    font-family: "Century Gothic";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 3.2px;
+}
+
+.result-type-selector {
+    display: flex;
+    justify-content: end;
+}
